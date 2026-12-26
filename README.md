@@ -13,7 +13,7 @@
 - I'm a Full-Stack AI Engineer focused on LLM applications (RAG / Agent / LoRA fine-tuning) and algorithm engineering (CUDA / TensorRT / C++ SDK), with production experience in financial asset management scenarios.
 - I work across backend, frontend, and deployment, building with **Python, FastAPI, TypeScript, and Astro**.
 - I write technical deep dives on [Herbaria's Blog](https://herbaria.blog), covering AI, backend engineering, and the details behind the abstractions.
-- I care about understanding how systems work under the hood—from API behavior to model internals—and using that to build better products.
+- I care about the full path from model internals to shipped services—CUDA kernels, inference latency, retrieval quality, and the engineering that keeps them reliable in production.
 - Resume focus: LLM applications (RAG / Agent / fine-tuning) + algorithm engineering (CUDA numerical acceleration / TensorRT inference / C++ SDK delivery).
 
 ## 🎯 Current Focus
