@@ -170,19 +170,19 @@
 </div>
 
 <p align="left">
+  <a href="https://herbaria.blog"><img src="https://img.shields.io/badge/Herbaria%27s_Blog-herbaria.blog-6D28D9?style=flat-square&amp;logo=astro&amp;logoColor=white&amp;labelColor=4C1D95" alt="Herbaria's Blog: herbaria.blog" /></a>
   <a href="https://militai.top"><img src="./assets/militai-badge.svg" width="110" height="20" alt="MilitAI: militai.top" /></a>
   <a href="https://word2md-online.onrender.com"><img src="https://img.shields.io/badge/Word2MD-Live_Demo-3a4b5c?style=flat-square&amp;logo=render&amp;logoColor=white&amp;labelColor=24292f" alt="Word2MD: Live Demo" /></a>
-  <a href="https://herbaria.blog"><img src="https://img.shields.io/badge/Herbaria%27s_Blog-herbaria.blog-6D28D9?style=flat-square&amp;logo=astro&amp;logoColor=white&amp;labelColor=4C1D95" alt="Herbaria's Blog: herbaria.blog" /></a>
 </p>
 
 ## 📊 Contributions
 
 <table width="100%">
   <tr>
-    <td width="56%" valign="top">
+    <td width="48%" valign="top">
       <img src="./unsung.svg" width="100%" style="display:block;height:auto" alt="Unsung open source contributions" />
     </td>
-    <td width="44%" valign="top">
+    <td width="52%" valign="top">
       <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Herbariaa&amp;theme=github_dark" width="100%" style="display:block;height:auto" alt="GitHub repositories per language" />
     </td>
   </tr>
