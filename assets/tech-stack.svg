@@ -1,69 +1,106 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
   <title id="title">Tech Stack</title>
-  <desc id="desc">A flat illustration of an engineer working at a laptop, surrounded by floating bubbles for CUDA, TensorRT, vLLM, RAG, FastAPI, PyTorch, C++ SDK, and Docker.</desc>
+  <desc id="desc">A dark engineering HUD with a headphone-wearing engineer viewed from behind at a dual-screen desk, an RTX 4090 GPU wireframe, a terminal, and eighteen floating technology bubbles: CUDA, TensorRT, vLLM, RAG, FastAPI, PyTorch, C++ SDK, Docker, LangChain, Milvus, Redis, Kubernetes, MySQL, Agent, Python, LoRA, OCR, and Prometheus.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#07101f"/>
-      <stop offset=".55" stop-color="#0b1427"/>
-      <stop offset="1" stop-color="#15122c"/>
+      <stop offset="0" stop-color="#050b16"/>
+      <stop offset=".52" stop-color="#081326"/>
+      <stop offset="1" stop-color="#110f25"/>
     </linearGradient>
-    <radialGradient id="halo" cx="50%" cy="64%" r="55%">
-      <stop offset="0" stop-color="#22d3ee" stop-opacity=".22"/>
-      <stop offset=".48" stop-color="#6366f1" stop-opacity=".09"/>
+    <radialGradient id="halo" cx="50%" cy="62%" r="58%">
+      <stop offset="0" stop-color="#0ea5e9" stop-opacity=".18"/>
+      <stop offset=".48" stop-color="#6366f1" stop-opacity=".08"/>
       <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="screenHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#22d3ee"/>
-      <stop offset=".5" stop-color="#38bdf8" stop-opacity=".2"/>
+      <stop offset=".5" stop-color="#38bdf8" stop-opacity=".18"/>
       <stop offset="1" stop-color="#a78bfa"/>
     </linearGradient>
-    <linearGradient id="traceLeft" gradientUnits="userSpaceOnUse" x1="200" y1="0" x2="480" y2="0">
-      <stop offset="0" stop-color="#22d3ee" stop-opacity=".55"/>
-      <stop offset="1" stop-color="#818cf8" stop-opacity=".08"/>
+    <linearGradient id="traceLeft" gradientUnits="userSpaceOnUse" x1="30" y1="0" x2="454" y2="0">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity=".68"/>
+      <stop offset="1" stop-color="#818cf8" stop-opacity=".12"/>
     </linearGradient>
-    <linearGradient id="traceRight" gradientUnits="userSpaceOnUse" x1="1060" y1="0" x2="720" y2="0">
-      <stop offset="0" stop-color="#a78bfa" stop-opacity=".55"/>
-      <stop offset="1" stop-color="#22d3ee" stop-opacity=".08"/>
+    <linearGradient id="traceRight" gradientUnits="userSpaceOnUse" x1="1170" y1="0" x2="714" y2="0">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity=".68"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity=".12"/>
     </linearGradient>
     <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
       <path d="M30 0H0V30" fill="none" stroke="#94a3b8" stroke-opacity=".11" stroke-width="1"/>
     </pattern>
     <linearGradient id="hoodie" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#2563eb"/>
-      <stop offset="1" stop-color="#1e40af"/>
+      <stop offset="0" stop-color="#142b49"/>
+      <stop offset="1" stop-color="#060e1c"/>
     </linearGradient>
     <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#475569"/>
-      <stop offset="1" stop-color="#1e293b"/>
+      <stop offset="0" stop-color="#28384d"/>
+      <stop offset="1" stop-color="#0d1728"/>
     </linearGradient>
     <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0f172a"/>
-      <stop offset="1" stop-color="#111c36"/>
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="1" stop-color="#0d1b30"/>
     </linearGradient>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="18"/>
+    <linearGradient id="chipGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset=".5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <filter id="glow-sm" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4"/>
     </filter>
     <clipPath id="frame">
       <rect width="1200" height="300" rx="24"/>
     </clipPath>
     <style>
-      .bubble-enter { opacity: 0; transform: translateY(6px); animation: bubble-in .7s cubic-bezier(.2,.75,.25,1) forwards; }
-      .bubble-float { animation: bubble-float 5.4s ease-in-out infinite; }
-      .trace { stroke-dasharray: 5 10; animation: trace-flow 9s linear infinite; }
-      .screen-glow { animation: screen-pulse 4.2s ease-in-out infinite; }
-      .cursor { animation: cursor-blink 1.05s steps(1,end) infinite; }
-      .steam { animation: steam-rise 3.8s ease-in-out infinite; }
-      @keyframes bubble-in { to { opacity: 1; transform: translateY(0); } }
-      @keyframes bubble-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
-      @keyframes trace-flow { to { stroke-dashoffset: -150; } }
-      @keyframes screen-pulse { 0%, 100% { opacity: .16; } 50% { opacity: .29; } }
-      @keyframes cursor-blink { 0%, 44% { opacity: 1; } 45%, 100% { opacity: 0; } }
-      @keyframes steam-rise { 0%, 100% { opacity: .25; transform: translateY(1px); } 50% { opacity: .65; transform: translateY(-2px); } }
-      text { font-family: "JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 19px; font-weight: 700; letter-spacing: .35px; }
+      text { font-family: "JetBrains Mono", "SFMono-Regular", ui-monospace, Consolas, "Liberation Mono", monospace; }
+      .bubble { animation: bob 6s ease-in-out infinite; }
+      .core-glow { opacity: .17; animation: core-glow 4.4s ease-in-out infinite; }
+      .core-ring { animation: ring-pulse 4.4s ease-in-out infinite; }
+      .trace { fill: none; stroke-width: 1.15; stroke-dasharray: 3 8; stroke-linecap: round; animation: trace-flow 7.5s linear infinite; }
+      .screen-glow { animation: screen-pulse 5.6s ease-in-out infinite; }
+      .code-line { opacity: .35; animation: line-scan 4.8s linear infinite; }
+      .cursor { animation: blink 1.05s steps(1,end) infinite; }
+      .chip-glow { opacity: .16; animation: chip-pulse 3.6s ease-in-out infinite; }
+      .chip-edge { animation: chip-edge 3.6s ease-in-out infinite; }
+      .pulse { animation: pulse 2.3s ease-in-out infinite; }
+      .steam { animation: steam 3.8s ease-in-out infinite; }
+      .headset-glow { opacity: .3; animation: headset-glow 3.4s ease-in-out infinite; }
+      .core-text { font-size: 14px; font-weight: 700; fill: #eef5ff; letter-spacing: .2px; }
+      .ext-text { font-size: 12px; font-weight: 600; fill: #d8e5f3; letter-spacing: .1px; }
+      .small-text { font-size: 10.5px; font-weight: 600; fill: #c6d5e6; letter-spacing: .15px; }
+      .metric { font-size: 10px; font-weight: 500; fill: #8fc7ef; opacity: .92; }
+      .code-text { font-size: 6.3px; fill: #7dd3fc; letter-spacing: .06px; }
+      .screen-title { font-size: 5.25px; fill: #90acc8; letter-spacing: .5px; }
+      .chip-label { font-size: 9.8px; font-weight: 600; fill: #9fb6d0; letter-spacing: .35px; }
+      .term { font-size: 6.5px; fill: #89a4bf; letter-spacing: .05px; }
+      .term-cmd { font-size: 6.5px; fill: #67e8f9; letter-spacing: .05px; }
+      .term-title { font-size: 5.7px; fill: #6f8ca8; letter-spacing: .45px; }
+      .hud { font-size: 7.6px; fill: #7dd3fc; letter-spacing: 1.25px; opacity: .74; }
+      .ghost { font-size: 7px; fill: #38bdf8; letter-spacing: .55px; opacity: .15; }
+      @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
+      @keyframes core-glow { 0%, 100% { opacity: .12; } 50% { opacity: .32; } }
+      @keyframes ring-pulse { 0%, 100% { stroke-opacity: .52; } 50% { stroke-opacity: .94; } }
+      @keyframes trace-flow { to { stroke-dashoffset: -77; } }
+      @keyframes screen-pulse { 0%, 100% { opacity: .1; } 50% { opacity: .18; } }
+      @keyframes line-scan { 0%, 100% { opacity: .34; } 6% { opacity: 1; } 18% { opacity: .34; } }
+      @keyframes blink { 0%, 44% { opacity: 1; } 45%, 100% { opacity: 0; } }
+      @keyframes chip-pulse { 0%, 100% { opacity: .1; } 50% { opacity: .27; } }
+      @keyframes chip-edge { 0%, 100% { stroke-opacity: .65; } 50% { stroke-opacity: 1; } }
+      @keyframes pulse { 0%, 100% { opacity: .3; } 50% { opacity: 1; } }
+      @keyframes steam { 0%, 100% { opacity: .2; transform: translateY(1px); } 50% { opacity: .6; transform: translateY(-2px); } }
+      @keyframes headset-glow { 0%, 100% { opacity: .18; } 50% { opacity: .48; } }
       @media (prefers-reduced-motion: reduce) {
-        .bubble-enter { animation: none; opacity: 1; transform: none; }
-        .bubble-float, .trace, .screen-glow, .cursor, .steam { animation: none !important; }
-        .screen-glow { opacity: .2; }
+        .bubble, .core-glow, .core-ring, .trace, .screen-glow, .code-line, .cursor, .chip-glow, .chip-edge, .pulse, .steam, .headset-glow { animation: none !important; }
+        .core-glow, .chip-glow { opacity: .17; }
+        .core-ring, .chip-edge { stroke-opacity: .85; }
+        .code-line { opacity: .88; }
         .cursor { opacity: 1; }
       }
     </style>
@@ -72,167 +109,278 @@
   <g clip-path="url(#frame)">
     <rect width="1200" height="300" fill="url(#bg)"/>
     <rect width="1200" height="300" fill="url(#grid)"/>
-    <ellipse cx="600" cy="192" rx="330" ry="170" fill="url(#halo)"/>
-    <ellipse cx="130" cy="24" rx="240" ry="120" fill="#0ea5e9" opacity=".05" filter="url(#glow)"/>
-    <ellipse cx="1080" cy="270" rx="220" ry="100" fill="#8b5cf6" opacity=".07" filter="url(#glow)"/>
+    <ellipse cx="600" cy="188" rx="350" ry="175" fill="url(#halo)"/>
+    <ellipse cx="130" cy="20" rx="230" ry="110" fill="#0ea5e9" opacity=".045" filter="url(#glow)"/>
+    <ellipse cx="1080" cy="280" rx="220" ry="95" fill="#8b5cf6" opacity=".065" filter="url(#glow)"/>
+    <circle cx="590" cy="170" r="168" fill="none" stroke="#38bdf8" stroke-opacity=".08" stroke-dasharray="2 9"/>
+    <circle cx="590" cy="170" r="222" fill="none" stroke="#a78bfa" stroke-opacity=".055" stroke-dasharray="2 14"/>
 
-    <g fill="#7dd3fc" opacity=".32">
-      <circle cx="370" cy="48" r="1.6"/>
-      <circle cx="402" cy="91" r="1.3"/>
-      <circle cx="410" cy="244" r="1.5"/>
-      <circle cx="790" cy="42" r="1.5"/>
-      <circle cx="770" cy="86" r="1.2"/>
-      <circle cx="798" cy="249" r="1.6"/>
+    <text class="ghost" x="342" y="38" transform="rotate(90 342 38)">0x4E 0x56 0x49 0x44 0x49 0x41 0x20 0x32 0x34</text>
+    <text class="ghost" x="846" y="68" transform="rotate(90 846 68)">01001110 01010110 01001001 01000100 01001001 01000001 00110010 00110100</text>
+
+    <g fill="none" stroke="#22d3ee" stroke-opacity=".52" stroke-width="1.4" stroke-linecap="round">
+      <path d="M10 30V10h20"/>
+      <path d="M1190 30V10h-20"/>
+      <path d="M10 270v20h20"/>
+      <path d="M1190 270v20h-20"/>
+    </g>
+    <text class="hud" x="34" y="15">SYS: ONLINE</text>
+    <text class="hud" x="1168" y="15" text-anchor="end">GPU: 24GB</text>
+    <text class="hud" x="1168" y="286" text-anchor="end">STATE: STREAMING</text>
+
+    <g aria-hidden="true">
+      <path class="trace" d="M126 34C242 16 366 30 454 56" stroke="url(#traceLeft)" style="animation-delay:-0.00s"/>
+      <path class="trace" d="M294 41C344 41 396 55 454 68" stroke="url(#traceLeft)" style="animation-delay:-0.37s"/>
+      <path class="trace" d="M140 88C248 72 360 78 454 80" stroke="url(#traceLeft)" style="animation-delay:-0.74s"/>
+      <path class="trace" d="M269 111C320 108 392 97 454 90" stroke="url(#traceLeft)" style="animation-delay:-1.11s"/>
+      <path class="trace" d="M224 174C312 158 392 112 454 98" stroke="url(#traceLeft)" style="animation-delay:-1.48s"/>
+      <path class="trace" d="M100 167C240 138 362 111 454 106" stroke="url(#traceLeft)" style="animation-delay:-1.85s"/>
+      <path class="trace" d="M240 227C330 198 400 133 454 113" stroke="url(#traceLeft)" style="animation-delay:-2.22s"/>
+      <path class="trace" d="M310 237C355 214 420 136 454 120" stroke="url(#traceLeft)" style="animation-delay:-2.59s"/>
+      <path class="trace" d="M1048 37C930 32 800 48 714 64" stroke="url(#traceRight)" style="animation-delay:-2.96s"/>
+      <path class="trace" d="M870 41C820 43 765 63 714 76" stroke="url(#traceRight)" style="animation-delay:-3.33s"/>
+      <path class="trace" d="M904 101C860 104 822 122 794 138" stroke="url(#traceRight)" style="animation-delay:-3.70s"/>
+      <path class="trace" d="M1028 112C930 112 830 128 774 138" stroke="url(#traceRight)" style="animation-delay:-4.07s"/>
+      <path class="trace" d="M1000 145C936 139 864 142 816 154" stroke="url(#traceRight)" style="animation-delay:-4.44s"/>
+      <path class="trace" d="M964 167C920 164 856 165 816 172" stroke="url(#traceRight)" style="animation-delay:-4.81s"/>
+      <path class="trace" d="M1012 219C930 224 860 202 816 184" stroke="url(#traceRight)" style="animation-delay:-5.18s"/>
+      <path class="trace" d="M1096 227C970 238 874 214 816 196" stroke="url(#traceRight)" style="animation-delay:-5.55s"/>
+      <path class="trace" d="M548 19C536 26 524 35 520 44" stroke="#38bdf8" stroke-opacity=".28" style="animation-delay:-5.92s"/>
+      <path class="trace" d="M580 32C594 37 620 43 634 52" stroke="#38bdf8" stroke-opacity=".28" style="animation-delay:-6.29s"/>
     </g>
 
-    <g fill="none" stroke="#22d3ee" stroke-opacity=".36" stroke-width="1.5" stroke-linecap="round">
-      <path d="M28 52V28h24"/>
-      <path d="M1172 52V28h-24"/>
-      <path d="M28 248v24h24"/>
-      <path d="M1172 248v24h-24"/>
+    <ellipse class="screen-glow" cx="586" cy="86" rx="148" ry="52" fill="url(#screenHalo)" filter="url(#glow)"/>
+
+    <!-- monitor mounts -->
+    <g fill="#1a2a40" stroke="#314760" stroke-width="1">
+      <rect x="509" y="124" width="6" height="128" rx="3"/>
+      <rect x="490" y="249" width="44" height="5" rx="2.5"/>
+      <rect x="647" y="124" width="6" height="128" rx="3"/>
+      <rect x="630" y="249" width="40" height="5" rx="2.5"/>
     </g>
 
-    <g fill="none" stroke-width="1.4" stroke-linecap="round">
-      <path class="trace" stroke="url(#traceLeft)" d="M182 54C300 54 386 112 478 146"/>
-      <path class="trace" stroke="url(#traceLeft)" d="M190 114C302 114 380 147 462 158"/>
-      <path class="trace" stroke="url(#traceLeft)" d="M198 174C302 174 384 176 462 171"/>
-      <path class="trace" stroke="url(#traceLeft)" d="M200 234C314 234 390 206 478 185"/>
-      <path class="trace" stroke="url(#traceRight)" d="M1060 54C944 54 858 112 722 146"/>
-      <path class="trace" stroke="url(#traceRight)" d="M1040 114C930 114 852 147 738 158"/>
-      <path class="trace" stroke="url(#traceRight)" d="M1024 174C924 174 840 176 738 171"/>
-      <path class="trace" stroke="url(#traceRight)" d="M1064 234C936 234 844 206 722 185"/>
+    <!-- main screen: code -->
+    <g>
+      <rect x="454" y="44" width="124" height="80" rx="6" fill="#07101e" stroke="#4c6785" stroke-width="1.7"/>
+      <rect x="459" y="49" width="114" height="68" rx="3" fill="url(#screen)"/>
+      <circle cx="465" cy="55.5" r="1.15" fill="#fb7185"/>
+      <circle cx="469" cy="55.5" r="1.15" fill="#fbbf24"/>
+      <circle cx="473" cy="55.5" r="1.15" fill="#34d399"/>
+      <text class="screen-title" x="479" y="57.3">main.py</text>
+      <path d="M459 61H573" stroke="#1d3a55" stroke-width=".7"/>
+      <text class="code-line code-text" x="465" y="70" fill="#7dd3fc" style="animation-delay:0s">def serve(req):</text>
+      <text class="code-line code-text" x="465" y="78" fill="#a7f3d0" style="animation-delay:.96s">  ctx = rag.search(req)</text>
+      <text class="code-line code-text" x="465" y="86" fill="#c4b5fd" style="animation-delay:1.92s">  ans = llm.generate(ctx)</text>
+      <text class="code-line code-text" x="465" y="94" fill="#fde68a" style="animation-delay:2.88s">  return trt.infer(ans)</text>
+      <text class="code-line code-text" x="465" y="102" fill="#93c5fd" style="animation-delay:3.84s"># fp16 ready</text>
+      <rect class="cursor" x="508.5" y="97.5" width="2.2" height="5.5" rx=".8" fill="#e2e8f0"/>
     </g>
 
-    <g fill="#0b1427" stroke="#38bdf8" stroke-width="1.5" opacity=".7">
-      <circle cx="478" cy="146" r="3"/>
-      <circle cx="722" cy="146" r="3"/>
-    </g>
-
-    <ellipse class="screen-glow" cx="600" cy="170" rx="100" ry="72" fill="#22d3ee" filter="url(#glow)"/>
-
-    <ellipse cx="600" cy="283" rx="165" ry="7" fill="#020617" opacity=".6"/>
-
-    <g id="engineer">
-      <rect x="518" y="116" width="164" height="112" rx="38" fill="#111c33" stroke="#334155" stroke-width="2"/>
-
-      <rect x="590" y="118" width="20" height="22" rx="8" fill="#e8b58f"/>
-
-      <path d="M551 157c6-20 27-31 49-31s43 11 49 31l11 65H540z" fill="url(#hoodie)"/>
-      <path d="M578 132c7 9 14 13 22 13s15-4 22-13" fill="none" stroke="#1e3a8a" stroke-width="4" stroke-linecap="round"/>
-      <path d="M592 146v13M608 146v13" fill="none" stroke="#bfdbfe" stroke-width="2" stroke-linecap="round" opacity=".75"/>
-
-      <path d="M547 159c-16 15-14 37 11 42" fill="none" stroke="#1e40af" stroke-width="14" stroke-linecap="round"/>
-      <path d="M653 159c16 15 14 37-11 42" fill="none" stroke="#1e40af" stroke-width="14" stroke-linecap="round"/>
-
-      <circle cx="575" cy="102" r="5.5" fill="#e8b58f"/>
-      <circle cx="625" cy="102" r="5.5" fill="#e8b58f"/>
-      <circle cx="600" cy="99" r="26" fill="#f1c7a5"/>
-      <path d="M574 100c-2-20 10-33 27-33 16 0 28 12 27 32-6-10-16-16-28-16-12 0-21 6-26 17z" fill="#0f172a"/>
-
-      <g fill="#93c5fd" fill-opacity=".08" stroke="#bfdbfe" stroke-width="1.8">
-        <rect x="582.5" y="95.5" width="15" height="10" rx="3"/>
-        <rect x="602.5" y="95.5" width="15" height="10" rx="3"/>
+    <!-- secondary screen: live metric curve -->
+    <g>
+      <rect x="590" y="52" width="124" height="72" rx="6" fill="#07101e" stroke="#4c6785" stroke-width="1.7"/>
+      <rect x="595" y="57" width="114" height="62" rx="3" fill="url(#screen)"/>
+      <text class="screen-title" x="600" y="65">LIVE MONITOR</text>
+      <g fill="none" stroke="#2a4560" stroke-width=".55" stroke-opacity=".6">
+        <path d="M600 77H704M600 91H704M600 105H704"/>
+        <path d="M614 72V114M635 72V114M656 72V114M677 72V114M698 72V114"/>
       </g>
-      <path d="M597.5 100.5h5" fill="none" stroke="#bfdbfe" stroke-width="1.8" stroke-linecap="round"/>
-      <circle cx="590" cy="100.7" r="1.6" fill="#0f172a"/>
-      <circle cx="610" cy="100.7" r="1.6" fill="#0f172a"/>
-      <path d="M594 110c4 4 8 4 12 0" fill="none" stroke="#8a4f36" stroke-width="1.9" stroke-linecap="round"/>
-
-      <rect x="438" y="216" width="324" height="11" rx="5" fill="url(#desk)"/>
-      <rect x="450" y="216" width="300" height="2" rx="1" fill="#93c5fd" opacity=".42"/>
-      <rect x="458" y="227" width="9" height="56" rx="4" fill="#334155"/>
-      <rect x="733" y="227" width="9" height="56" rx="4" fill="#334155"/>
-      <path d="M470 261h260" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round"/>
-
-      <rect x="550" y="148" width="100" height="60" rx="6" fill="#0f172a" stroke="#64748b" stroke-width="2"/>
-      <rect x="555" y="153" width="90" height="50" rx="3" fill="url(#screen)"/>
-      <path d="M555 153h28l-16 50h-12z" fill="#ffffff" opacity=".04"/>
-
-      <g>
-        <rect x="563" y="160" width="12" height="3" rx="1.5" fill="#c084fc"/>
-        <rect x="578" y="160" width="17" height="3" rx="1.5" fill="#38bdf8"/>
-        <rect x="566" y="167" width="7" height="3" rx="1.5" fill="#f472b6"/>
-        <rect x="576" y="167" width="28" height="3" rx="1.5" fill="#34d399"/>
-        <rect x="566" y="174" width="19" height="3" rx="1.5" fill="#38bdf8"/>
-        <rect x="588" y="174" width="11" height="3" rx="1.5" fill="#fbbf24"/>
-        <rect x="563" y="181" width="10" height="3" rx="1.5" fill="#a78bfa"/>
-        <rect x="576" y="181" width="25" height="3" rx="1.5" fill="#38bdf8"/>
-        <rect class="cursor" x="605" y="179.5" width="3" height="5.5" rx="1" fill="#e2e8f0"/>
-      </g>
-
-      <path d="M545 206h110l8 9H537z" fill="#64748b"/>
-      <rect x="568" y="208.5" width="64" height="4" rx="2" fill="#334155" opacity=".85"/>
-
-      <circle cx="558" cy="202" r="6" fill="#f1c7a5"/>
-      <circle cx="642" cy="202" r="6" fill="#f1c7a5"/>
-
-      <path d="M692 196h22v14c0 3-2 5-5 5h-12c-3 0-5-2-5-5z" fill="#334155" stroke="#64748b" stroke-width="1.5"/>
-      <path d="M714 200h5c5 0 5 9 0 9h-5" fill="none" stroke="#64748b" stroke-width="2.3"/>
-      <path class="steam" d="M698 190c-3-4 3-6 0-10M706 190c-3-4 3-6 0-10" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M600 111L610 103L621 106L633 92L644 97L656 84L667 89L679 76L691 81L702 69" fill="none" stroke="#a78bfa" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M600 111L610 103L621 106L633 92L644 97L656 84L667 89L679 76L691 81L702 69" fill="none" stroke="#c4b5fd" stroke-width="3.5" stroke-opacity=".18" filter="url(#glow-sm)"/>
+      <circle class="pulse" cx="702" cy="69" r="2.5" fill="#c4b5fd"/>
+      <circle cx="702" cy="69" r="5" fill="none" stroke="#c4b5fd" stroke-opacity=".35" stroke-width=".8"/>
     </g>
 
-    <g class="bubble-enter" style="animation-delay:.15s">
-      <g class="bubble-float" style="animation-delay:.15s; animation-duration:5.3s">
-        <rect x="70" y="32" width="112" height="44" rx="22" fill="#22d3ee" fill-opacity=".1" stroke="#22d3ee" stroke-opacity=".7" stroke-width="1.4"/>
-        <circle cx="87" cy="54" r="3" fill="#22d3ee"/>
-        <text x="132" y="60" text-anchor="middle" fill="#e2e8f0">CUDA</text>
+    <!-- GPU wireframe chip -->
+    <g>
+      <rect class="chip-glow" x="709" y="135" width="116" height="82" rx="14" fill="url(#chipGrad)" filter="url(#glow)"/>
+      <g stroke="#38bdf8" stroke-opacity=".72" stroke-width="1">
+        <path d="M731 138V146M741 138V146M751 138V146M761 138V146M771 138V146M781 138V146M791 138V146M801 138V146"/>
+        <path d="M731 200V208M741 200V208M751 200V208M761 200V208M771 200V208M781 200V208M791 200V208M801 200V208"/>
+        <path d="M713 154H722M713 164H722M713 174H722M713 184H722M713 194H722"/>
+        <path d="M808 154H817M808 164H817M808 174H817M808 184H817M808 194H817"/>
       </g>
+      <rect class="chip-edge" x="722" y="146" width="86" height="54" rx="5" fill="#081425" stroke="url(#chipGrad)" stroke-opacity=".82" stroke-width="1.6"/>
+      <rect x="728" y="152" width="74" height="42" rx="2" fill="#0b1b30" stroke="#2e4765" stroke-width=".8"/>
+      <g fill="#22d3ee" fill-opacity=".6">
+        <rect x="732" y="156" width="5" height="5" rx=".7"/><rect x="740" y="156" width="5" height="5" rx=".7"/><rect x="748" y="156" width="5" height="5" rx=".7"/><rect x="756" y="156" width="5" height="5" rx=".7"/><rect x="764" y="156" width="5" height="5" rx=".7"/><rect x="772" y="156" width="5" height="5" rx=".7"/><rect x="780" y="156" width="5" height="5" rx=".7"/><rect x="788" y="156" width="5" height="5" rx=".7"/>
+        <rect x="732" y="164" width="5" height="5" rx="1"/><rect x="740" y="164" width="5" height="5" rx="1"/><rect x="748" y="164" width="5" height="5" rx="1"/><rect x="756" y="164" width="5" height="5" rx="1"/><rect x="764" y="164" width="5" height="5" rx="1"/><rect x="772" y="164" width="5" height="5" rx="1"/><rect x="780" y="164" width="5" height="5" rx="1"/><rect x="788" y="164" width="5" height="5" rx="1"/>
+      </g>
+      <g fill="#a78bfa" fill-opacity=".6">
+        <rect x="732" y="172" width="5" height="5" rx="1"/><rect x="740" y="172" width="5" height="5" rx="1"/><rect x="748" y="172" width="5" height="5" rx="1"/><rect x="756" y="172" width="5" height="5" rx="1"/><rect x="764" y="172" width="5" height="5" rx="1"/><rect x="772" y="172" width="5" height="5" rx="1"/><rect x="780" y="172" width="5" height="5" rx="1"/><rect x="788" y="172" width="5" height="5" rx="1"/>
+        <rect x="732" y="180" width="5" height="5" rx="1"/><rect x="740" y="180" width="5" height="5" rx="1"/><rect x="748" y="180" width="5" height="5" rx="1"/><rect x="756" y="180" width="5" height="5" rx="1"/><rect x="764" y="180" width="5" height="5" rx="1"/><rect x="772" y="180" width="5" height="5" rx="1"/><rect x="780" y="180" width="5" height="5" rx="1"/><rect x="788" y="180" width="5" height="5" rx="1"/>
+      </g>
+      <text class="chip-label" x="765" y="220" text-anchor="middle">NVIDIA</text>
+      <text class="chip-label" x="765" y="232" text-anchor="middle">RTX 4090 24GB</text>
     </g>
 
-    <g class="bubble-enter" style="animation-delay:.25s">
-      <g class="bubble-float" style="animation-delay:.25s; animation-duration:5.7s">
-        <rect x="1060" y="32" width="104" height="44" rx="22" fill="#fb7185" fill-opacity=".1" stroke="#fb7185" stroke-opacity=".7" stroke-width="1.4"/>
-        <circle cx="1077" cy="54" r="3" fill="#fb7185"/>
-        <text x="1118" y="60" text-anchor="middle" fill="#e2e8f0">vLLM</text>
-      </g>
+    <!-- engineer: rear silhouette, headphones, hoodie, hands and arms -->
+    <g>
+      <rect x="520" y="172" width="138" height="88" rx="30" fill="#06101d" stroke="#21415f" stroke-width="1.25"/>
+      <path d="M530 190v43M648 190v43" fill="none" stroke="#22d3ee" stroke-opacity=".2" stroke-width="1"/>
+      <path d="M552 188C566 179 576 176 589 176C603 176 615 179 628 188L635 252H544Z" fill="url(#hoodie)"/>
+      <path d="M559 188C563 172 575 164 589 164C603 164 615 172 619 188L628 198C614 187 602 183 589 183C576 183 563 187 550 198Z" fill="#0e2139" stroke="#21415d" stroke-width="1.1"/>
+      <path d="M589 190V247" fill="none" stroke="#1e3a59" stroke-width="1.2" opacity=".85"/>
+      <path d="M562 211C570 218 575 225 578 238M617 211C609 218 604 225 601 238" fill="none" stroke="#193652" stroke-width="1.1" stroke-linecap="round"/>
+      <path d="M550 193C564 183 574 180 587 180" fill="none" stroke="#38bdf8" stroke-opacity=".64" stroke-width="1.7" stroke-linecap="round"/>
+      <path d="M620 190C610 183 601 180 590 180" fill="none" stroke="#38bdf8" stroke-opacity=".48" stroke-width="1.6" stroke-linecap="round"/>
+      <ellipse cx="589" cy="162" rx="20" ry="21" fill="#07101e"/>
+      <path d="M577 153C581 146 587 143 594 145M581 147C586 142 593 142 598 147M599 147C603 150 605 154 606 158" fill="none" stroke="#2a5577" stroke-width="1.35" stroke-linecap="round"/>
+      <path d="M569 155C571 146 578 140 587 140" fill="none" stroke="#67e8f9" stroke-opacity=".6" stroke-width="1.2" stroke-linecap="round"/>
+      <path class="headset-glow" d="M567 156C567 136 576 128 588 128C600 128 610 138 610 156" fill="none" stroke="#22d3ee" stroke-width="5" stroke-linecap="round" filter="url(#glow-sm)"/>
+      <path d="M567 156C567 136 576 128 588 128C600 128 610 138 610 156" fill="none" stroke="#22d3ee" stroke-width="2.1" stroke-linecap="round"/>
+      <rect x="562" y="151" width="9" height="23" rx="4.5" fill="#091526" stroke="#22d3ee" stroke-width="1.4"/>
+      <rect x="606" y="151" width="9" height="23" rx="4.5" fill="#091526" stroke="#22d3ee" stroke-width="1.4"/>
+      <path d="M567 156C567 140 576 133 588 133C599 133 608 141 608 154" fill="none" stroke="#a5f3fc" stroke-opacity=".7" stroke-width=".8" stroke-linecap="round"/>
     </g>
 
-    <g class="bubble-enter" style="animation-delay:.35s">
-      <g class="bubble-float" style="animation-delay:.35s; animation-duration:5.1s">
-        <rect x="36" y="92" width="154" height="44" rx="22" fill="#a78bfa" fill-opacity=".1" stroke="#a78bfa" stroke-opacity=".7" stroke-width="1.4"/>
-        <circle cx="53" cy="114" r="3" fill="#a78bfa"/>
-        <text x="119" y="120" text-anchor="middle" fill="#e2e8f0">TensorRT</text>
+    <!-- desk, keyboard, mug and mouse -->
+    <g>
+      <ellipse cx="590" cy="285" rx="155" ry="6" fill="#020611" opacity=".7"/>
+      <rect x="390" y="250" width="384" height="9" rx="4.5" fill="url(#desk)"/>
+      <rect x="398" y="250" width="368" height="2" rx="1" fill="#54b9e8" opacity=".55"/>
+      <rect x="405" y="259" width="8" height="27" rx="4" fill="#24374f"/>
+      <rect x="751" y="259" width="8" height="27" rx="4" fill="#24374f"/>
+      <rect x="530" y="238" width="94" height="11" rx="2.5" fill="#0a1425" stroke="#3d566e" stroke-width="1"/>
+      <g stroke="#7289a1" stroke-width="1.6" stroke-linecap="round" opacity=".7">
+        <path d="M536 242h4M544 242h4M552 242h4M560 242h4M568 242h4M576 242h4M584 242h4M592 242h4M600 242h4M608 242h4M616 242h4"/>
+        <path d="M540 246h4M548 246h4M556 246h4M564 246h4M572 246h4M580 246h4M588 246h4M596 246h4M604 246h4M612 246h4"/>
       </g>
+      <ellipse cx="642" cy="244" rx="9" ry="5.5" fill="#0b1628" stroke="#3d566e" stroke-width="1" transform="rotate(-8 642 244)"/>
+      <path d="M666 199h19v15c0 3-2 5-5 5h-9c-3 0-5-2-5-5z" fill="#0c1a2e" stroke="#4b6b88" stroke-width="1.3"/>
+      <path d="M685 203h5c5 0 5 9 0 9h-5" fill="none" stroke="#4b6b88" stroke-width="2.2"/>
+      <path class="steam" d="M671 192c-3-4 3-6 0-10M679 192c-3-4 3-6 0-10" fill="none" stroke="#83a6c4" stroke-opacity=".75" stroke-width="1.6" stroke-linecap="round"/>
     </g>
 
-    <g class="bubble-enter" style="animation-delay:.45s">
-      <g class="bubble-float" style="animation-delay:.45s; animation-duration:5.5s">
-        <rect x="1040" y="92" width="136" height="44" rx="22" fill="#fb923c" fill-opacity=".1" stroke="#fb923c" stroke-opacity=".7" stroke-width="1.4"/>
-        <circle cx="1057" cy="114" r="3" fill="#fb923c"/>
-        <text x="1114" y="120" text-anchor="middle" fill="#e2e8f0">PyTorch</text>
-      </g>
+    <!-- arms and hands drawn over the desk -->
+    <g>
+      <path d="M553 192C538 213 540 232 554 242" fill="none" stroke="#0a172b" stroke-width="16" stroke-linecap="round"/>
+      <path d="M618 192C633 213 631 232 617 242" fill="none" stroke="#0a172b" stroke-width="16" stroke-linecap="round"/>
+      <path d="M546 204C540 221 543 234 551 241" fill="none" stroke="#1f5681" stroke-opacity=".55" stroke-width="1.3" stroke-linecap="round"/>
+      <path d="M631 204C638 221 635 234 626 241" fill="none" stroke="#1f5681" stroke-opacity=".55" stroke-width="1.3" stroke-linecap="round"/>
+      <rect x="549" y="239" width="15" height="8" rx="4" fill="#b8876b"/>
+      <rect x="615" y="239" width="15" height="8" rx="4" fill="#b8876b"/>
     </g>
 
-    <g class="bubble-enter" style="animation-delay:.55s">
-      <g class="bubble-float" style="animation-delay:.55s; animation-duration:5.8s">
-        <rect x="68" y="152" width="130" height="44" rx="22" fill="#2dd4bf" fill-opacity=".1" stroke="#2dd4bf" stroke-opacity=".7" stroke-width="1.4"/>
-        <circle cx="85" cy="174" r="3" fill="#2dd4bf"/>
-        <text x="139" y="180" text-anchor="middle" fill="#e2e8f0">FastAPI</text>
-      </g>
+    <!-- compact terminal -->
+    <g>
+      <rect x="16" y="214" width="148" height="74" rx="6" fill="#06101e" stroke="#2a4664" stroke-width="1.2"/>
+      <path d="M16 228H164" fill="none" stroke="#223c57" stroke-width="1"/>
+      <circle cx="26" cy="221" r="1.35" fill="#fb7185"/>
+      <circle cx="31" cy="221" r="1.35" fill="#fbbf24"/>
+      <circle cx="36" cy="221" r="1.35" fill="#34d399"/>
+      <text class="term-title" x="44" y="223">bash</text>
+      <text class="term-cmd" x="25" y="238">$ nvcc --version</text>
+      <text class="term" x="32" y="247">release 12.4</text>
+      <text class="term-cmd" x="25" y="256">$ python serve.py</text>
+      <text class="term" x="32" y="265">:8000 running</text>
+      <text class="term-cmd" x="25" y="274">$ docker ps</text>
+      <text class="term" x="32" y="283">api  Up 2m</text>
+      <rect class="cursor" x="71" y="278" width="2" height="5.4" rx=".7" fill="#67e8f9"/>
     </g>
 
-    <g class="bubble-enter" style="animation-delay:.65s">
-      <g class="bubble-float" style="animation-delay:.65s; animation-duration:5s">
-        <rect x="1024" y="152" width="134" height="44" rx="22" fill="#60a5fa" fill-opacity=".1" stroke="#60a5fa" stroke-opacity=".7" stroke-width="1.4"/>
-        <circle cx="1041" cy="174" r="3" fill="#60a5fa"/>
-        <text x="1097" y="180" text-anchor="middle" fill="#e2e8f0">C++ SDK</text>
-      </g>
+    <g aria-hidden="true">
+    <g class="bubble" style="animation-delay:-1.00s">
+      <rect x="22" y="20" width="104" height="27" rx="13.5" fill="#0a1526" stroke="#5eead4" stroke-opacity=".58" stroke-width="1.2"/>
+      <text class="ext-text" x="74.0" y="38" text-anchor="middle">LangChain</text>
     </g>
 
-    <g class="bubble-enter" style="animation-delay:.75s">
-      <g class="bubble-float" style="animation-delay:.75s; animation-duration:5.4s">
-        <rect x="98" y="212" width="102" height="44" rx="22" fill="#fbbf24" fill-opacity=".1" stroke="#fbbf24" stroke-opacity=".7" stroke-width="1.4"/>
-        <circle cx="115" cy="234" r="3" fill="#fbbf24"/>
-        <text x="155" y="240" text-anchor="middle" fill="#e2e8f0">RAG</text>
-      </g>
+    <g class="bubble" style="animation-delay:-1.37s">
+      <rect class="core-glow" x="203" y="21" width="94" height="40" rx="20.0" fill="#22d3ee" filter="url(#glow-sm)" style="animation-delay:-0.43s"/>
+      <rect class="core-ring" x="206" y="24" width="88" height="34" rx="17.0" fill="#0a1425" stroke="#22d3ee" stroke-opacity=".62" stroke-width="1.4"/>
+      <text class="core-text" x="250.0" y="46" text-anchor="middle">CUDA</text>
+      <text class="metric" x="204" y="74">CUDA: 15min → 2min</text>
     </g>
 
-    <g class="bubble-enter" style="animation-delay:.85s">
-      <g class="bubble-float" style="animation-delay:.85s; animation-duration:5.2s">
-        <rect x="1064" y="212" width="116" height="44" rx="22" fill="#38bdf8" fill-opacity=".1" stroke="#38bdf8" stroke-opacity=".7" stroke-width="1.4"/>
-        <circle cx="1081" cy="234" r="3" fill="#38bdf8"/>
-        <text x="1128" y="240" text-anchor="middle" fill="#e2e8f0">Docker</text>
-      </g>
+    <g class="bubble" style="animation-delay:-1.74s">
+      <rect class="core-glow" x="13" y="85" width="138" height="40" rx="20.0" fill="#38bdf8" filter="url(#glow-sm)" style="animation-delay:-0.86s"/>
+      <rect class="core-ring" x="16" y="88" width="132" height="34" rx="17.0" fill="#0a1425" stroke="#38bdf8" stroke-opacity=".62" stroke-width="1.4"/>
+      <text class="core-text" x="82.0" y="110" text-anchor="middle">TensorRT</text>
+      <text class="metric" x="16" y="140">TensorRT: 8.5ms → 4.2ms</text>
+    </g>
+
+    <g class="bubble" style="animation-delay:-2.11s">
+      <rect class="core-glow" x="202" y="91" width="70" height="40" rx="20.0" fill="#a78bfa" filter="url(#glow-sm)" style="animation-delay:-1.29s"/>
+      <rect class="core-ring" x="205" y="94" width="64" height="34" rx="17.0" fill="#0a1425" stroke="#a78bfa" stroke-opacity=".62" stroke-width="1.4"/>
+      <text class="core-text" x="237.0" y="116" text-anchor="middle">RAG</text>
+      <text class="metric" x="202" y="145">RAG: Recall@5 0.86</text>
+    </g>
+
+    <g class="bubble" style="animation-delay:-2.48s">
+      <rect class="core-glow" x="121" y="154" width="106" height="40" rx="20.0" fill="#2dd4bf" filter="url(#glow-sm)" style="animation-delay:-1.72s"/>
+      <rect class="core-ring" x="124" y="157" width="100" height="34" rx="17.0" fill="#0a1425" stroke="#2dd4bf" stroke-opacity=".62" stroke-width="1.4"/>
+      <text class="core-text" x="174.0" y="179" text-anchor="middle">FastAPI</text>
+    </g>
+
+    <g class="bubble" style="animation-delay:-2.85s">
+      <rect x="22" y="154" width="78" height="27" rx="13.5" fill="#0a1526" stroke="#c4b5fd" stroke-opacity=".58" stroke-width="1.2"/>
+      <text class="ext-text" x="61.0" y="172" text-anchor="middle">Milvus</text>
+    </g>
+
+    <g class="bubble" style="animation-delay:-3.22s">
+      <rect x="176" y="214" width="70" height="27" rx="13.5" fill="#0a1526" stroke="#fda4af" stroke-opacity=".58" stroke-width="1.2"/>
+      <text class="ext-text" x="211.0" y="232" text-anchor="middle">Redis</text>
+    </g>
+
+    <g class="bubble" style="animation-delay:-3.59s">
+      <rect x="270" y="226" width="44" height="22" rx="11.0" fill="#0a1526" stroke="#2dd4bf" stroke-opacity=".6" stroke-width="1"/>
+      <text class="small-text" x="292.0" y="241" text-anchor="middle">OCR</text>
+    </g>
+
+    <g class="bubble" style="animation-delay:-3.96s">
+      <rect class="core-glow" x="1045" y="17" width="110" height="40" rx="20.0" fill="#fb923c" filter="url(#glow-sm)" style="animation-delay:-3.44s"/>
+      <rect class="core-ring" x="1048" y="20" width="104" height="34" rx="17.0" fill="#0a1425" stroke="#fb923c" stroke-opacity=".62" stroke-width="1.4"/>
+      <text class="core-text" x="1100.0" y="42" text-anchor="middle">PyTorch</text>
+    </g>
+
+    <g class="bubble" style="animation-delay:-4.33s">
+      <rect class="core-glow" x="867" y="21" width="88" height="40" rx="20.0" fill="#f472b6" filter="url(#glow-sm)" style="animation-delay:-3.87s"/>
+      <rect class="core-ring" x="870" y="24" width="82" height="34" rx="17.0" fill="#0a1425" stroke="#f472b6" stroke-opacity=".62" stroke-width="1.4"/>
+      <text class="core-text" x="911.0" y="46" text-anchor="middle">vLLM</text>
+      <text class="metric" x="868" y="74">vLLM: P99 180ms</text>
+    </g>
+
+    <g class="bubble" style="animation-delay:-4.70s">
+      <rect x="904" y="88" width="110" height="27" rx="13.5" fill="#0a1526" stroke="#7dd3fc" stroke-opacity=".58" stroke-width="1.2"/>
+      <text class="ext-text" x="959.0" y="106" text-anchor="middle">Kubernetes</text>
+    </g>
+
+    <g class="bubble" style="animation-delay:-5.07s">
+      <rect class="core-glow" x="1025" y="85" width="116" height="40" rx="20.0" fill="#60a5fa" filter="url(#glow-sm)" style="animation-delay:-4.73s"/>
+      <rect class="core-ring" x="1028" y="88" width="110" height="34" rx="17.0" fill="#0a1425" stroke="#60a5fa" stroke-opacity=".62" stroke-width="1.4"/>
+      <text class="core-text" x="1083.0" y="110" text-anchor="middle">C++ SDK</text>
+    </g>
+
+    <g class="bubble" style="animation-delay:-5.44s">
+      <rect x="1000" y="144" width="76" height="27" rx="13.5" fill="#0a1526" stroke="#93c5fd" stroke-opacity=".58" stroke-width="1.2"/>
+      <text class="ext-text" x="1038.0" y="162" text-anchor="middle">MySQL</text>
+    </g>
+
+    <g class="bubble" style="animation-delay:-5.81s">
+      <rect class="core-glow" x="873" y="147" width="94" height="40" rx="20.0" fill="#38bdf8" filter="url(#glow-sm)" style="animation-delay:-5.59s"/>
+      <rect class="core-ring" x="876" y="150" width="88" height="34" rx="17.0" fill="#0a1425" stroke="#38bdf8" stroke-opacity=".62" stroke-width="1.4"/>
+      <text class="core-text" x="920.0" y="172" text-anchor="middle">Docker</text>
+    </g>
+
+    <g class="bubble" style="animation-delay:-6.18s">
+      <rect x="1012" y="206" width="70" height="27" rx="13.5" fill="#0a1526" stroke="#a5b4fc" stroke-opacity=".58" stroke-width="1.2"/>
+      <text class="ext-text" x="1047.0" y="224" text-anchor="middle">Agent</text>
+    </g>
+
+    <g class="bubble" style="animation-delay:-6.55s">
+      <rect x="1096" y="216" width="84" height="22" rx="11.0" fill="#0a1526" stroke="#fb923c" stroke-opacity=".6" stroke-width="1"/>
+      <text class="small-text" x="1138.0" y="231" text-anchor="middle">Prometheus</text>
+    </g>
+
+    <g class="bubble" style="animation-delay:-6.92s">
+      <rect x="492" y="8" width="56" height="22" rx="11.0" fill="#0a1526" stroke="#fbbf24" stroke-opacity=".6" stroke-width="1"/>
+      <text class="small-text" x="520.0" y="23" text-anchor="middle">Python</text>
+    </g>
+
+    <g class="bubble" style="animation-delay:-7.29s">
+      <rect x="556" y="10" width="46" height="22" rx="11.0" fill="#0a1526" stroke="#f472b6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="small-text" x="579.0" y="25" text-anchor="middle">LoRA</text>
+    </g>
     </g>
   </g>
 
