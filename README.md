@@ -120,8 +120,8 @@
     <td width="50%" valign="top">
       <strong>Math &amp; Optimization</strong>
       <p>
-        <a href="https://en.wikipedia.org/wiki/Convex_optimization"><img src="https://img.shields.io/badge/Convex_Optimization-2F648F?style=for-the-badge" alt="Convex Optimization" height="28" /></a>
-        <a href="https://en.wikipedia.org/wiki/Nonlinear_programming"><img src="https://img.shields.io/badge/Nonlinear_Optimization-356A93?style=for-the-badge" alt="Nonlinear Optimization" height="28" /></a>
+        <a href="https://en.wikipedia.org/wiki/Convex_optimization"><img src="https://img.shields.io/badge/Convex_Opt.-2F648F?style=for-the-badge" alt="Convex Opt." height="28" /></a>
+        <a href="https://en.wikipedia.org/wiki/Nonlinear_programming"><img src="https://img.shields.io/badge/Nonlinear_Opt.-356A93?style=for-the-badge" alt="Nonlinear Opt." height="28" /></a>
         <a href="https://en.wikipedia.org/wiki/Stochastic_dynamic_programming"><img src="https://img.shields.io/badge/DP_%26_Stochastic_Opt.-3D6D8C?style=for-the-badge" alt="DP &amp; Stochastic Opt." height="28" /></a>
         <a href="https://en.wikipedia.org/wiki/Numerical_analysis"><img src="https://img.shields.io/badge/Numerical_Analysis-4E7186?style=for-the-badge" alt="Numerical Analysis" height="28" /></a>
       </p>
