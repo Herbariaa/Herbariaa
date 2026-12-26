@@ -6,8 +6,8 @@
 <line x1="25" y1="66" x2="445" y2="66" stroke="#30363d" stroke-width="1"/>
 <text x="25" y="110" fill="#58a6ff" font-size="34" font-weight="800">9</text>
 <text x="70" y="99" fill="#c9d1d9" font-size="13.5">public repositories</text>
-<text x="70" y="117" fill="#8b949e" font-size="12.5">1,191 contributions in the last year</text>
+<text x="70" y="117" fill="#8b949e" font-size="12.5">1,192 contributions in the last year</text>
 <text x="25" y="148" fill="#c9d1d9" font-size="13">4 contribution years</text>
-<text x="25" y="171" fill="#8b949e" font-size="12.5">Top repo languages: Python 5 · Astro 1 · Vue 1 · Other 2</text>
+<text x="25" y="171" fill="#8b949e" font-size="12.5">Top repo languages: Python 6 · Astro 1 · Vue 1 · Other 1</text>
 <text x="25" y="195" fill="#8b949e" font-size="11.5">Selected: ai-prod-bench · docrag · invest-opt-engine</text>
 </svg>
