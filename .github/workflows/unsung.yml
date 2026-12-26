@@ -1,0 +1,26 @@
+name: Generate unsung contribution card
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-contributions
+  cancel-in-progress: false
+
+jobs:
+  unsung:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: ingrid-owusu/unsung@v1
+        with:
+          theme: dark
+          since: year
+          output: unsung.svg
