@@ -14,7 +14,6 @@
 - I work across backend, frontend, and deployment, building with **Python, FastAPI, TypeScript, and Astro**.
 - I write technical deep dives on [Herbaria's Blog](https://herbaria.blog), covering AI, backend engineering, and the details behind the abstractions.
 - I care about the full path from model internals to shipped services—CUDA kernels, inference latency, retrieval quality, and the engineering that keeps them reliable in production.
-- Resume focus: LLM applications (RAG / Agent / fine-tuning) + algorithm engineering (CUDA numerical acceleration / TensorRT inference / C++ SDK delivery).
 
 ## 🎯 Current Focus
 
