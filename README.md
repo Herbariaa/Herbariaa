@@ -21,56 +21,113 @@
 - RAG retrieval & reranking: semantic chunking + vector retrieval + reranking, Recall@5 improved from 0.72 to 0.86 on a 200-item human-annotated eval set.
 - CUDA numerical acceleration: GPU parallelization for batch asset valuation/backtesting, 100k-asset batch reduced from 15min to 2min, peak VRAM from 18GB to 9GB.
 - Inference serving: TensorRT FP16 latency 8.5ms → 4.2ms; vLLM + Agent microservice packaging and load testing.
+- Quantitative backtesting & optimization: Python multiprocessing, NumPy, C++ extension, objective/constraint modeling.
 
 ## 🛠️ Technologies and Tools I Use
-
-**Languages:** <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" height="28" /></a> <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" height="28" /></a> <a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" alt="C++" height="28" /></a> <a href="https://www.java.com/"><img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java" height="28" /></a>
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>LLM &amp; AI</h3>
+      <h3>Languages</h3>
       <p>
-        <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" height="28" /></a>
-        <a href="https://www.langchain.com/"><img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&amp;logo=langchain&amp;logoColor=white" alt="LangChain" height="28" /></a>
-        <a href="https://en.wikipedia.org/wiki/Retrieval-augmented_generation"><img src="https://img.shields.io/badge/RAG-Vector_Retrieval_%2B_Reranking-6F42C1?style=for-the-badge" alt="RAG: Vector Retrieval + Reranking" height="28" /></a>
+        <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-475569?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" height="28" /></a>
+        <a href="https://www.java.com/"><img src="https://img.shields.io/badge/Java-475569?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java" height="28" /></a>
+        <a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C%2B%2B-475569?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" alt="C++" height="28" /></a>
       </p>
-      <p>TensorFlow · OCR/layout parsing · Agent workflows · Prompt engineering · LoRA/QLoRA fine-tuning</p>
+      <p>
+        <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">JavaScript</a>
+        <a href="https://www.typescriptlang.org/" style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">TypeScript</a>
+        <a href="https://go.dev/" style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">Go</a>
+        <a href="https://www.gnu.org/software/bash/" style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">Shell</a>
+      </p>
     </td>
     <td width="50%" valign="top">
-      <h3>Inference &amp; Acceleration</h3>
+      <h3>LLM &amp; AI</h3>
       <p>
-        <a href="https://developer.nvidia.com/cuda-toolkit"><img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&amp;logo=nvidia&amp;logoColor=white" alt="CUDA" height="28" /></a>
-        <a href="https://developer.nvidia.com/tensorrt"><img src="https://img.shields.io/badge/TensorRT_FP16-76B900?style=for-the-badge&amp;logo=nvidia&amp;logoColor=white" alt="TensorRT FP16" height="28" /></a>
-        <a href="https://docs.vllm.ai/"><img src="https://img.shields.io/badge/vLLM-FF6F00?style=for-the-badge" alt="vLLM" height="28" /></a>
-        <a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C%2B%2B_SDK-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" alt="C++ SDK" height="28" /></a>
+        <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-475569?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" height="28" /></a>
+        <a href="https://www.langchain.com/"><img src="https://img.shields.io/badge/LangChain-475569?style=for-the-badge&amp;logo=langchain&amp;logoColor=white" alt="LangChain" height="28" /></a>
+        <a href="https://en.wikipedia.org/wiki/Retrieval-augmented_generation"><img src="https://img.shields.io/badge/RAG-475569?style=for-the-badge" alt="RAG" height="28" /></a>
       </p>
-      <p>kernel fusion · operator fusion · memory optimization · async copy · dynamic library packaging</p>
+      <p>
+        <a href="https://www.tensorflow.org/" style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">TensorFlow</a>
+        <span style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">OCR/layout parsing</span>
+        <span style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">Agent workflows</span>
+        <span style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">Prompt engineering</span>
+        <a href="https://arxiv.org/abs/2305.14314" style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">LoRA/QLoRA fine-tuning</a>
+        <span style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">Vector retrieval + reranking</span>
+      </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Engineering</h3>
+      <h3>Inference &amp; Acceleration</h3>
       <p>
-        <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" height="28" /></a>
-        <a href="https://vuejs.org/"><img src="https://img.shields.io/badge/Vue3-4FC08D?style=for-the-badge&amp;logo=vuedotjs&amp;logoColor=white" alt="Vue3" height="28" /></a>
-        <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" height="28" /></a>
-        <a href="https://kubernetes.io/"><img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&amp;logo=kubernetes&amp;logoColor=white" alt="Kubernetes" height="28" /></a>
-        <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" height="28" /></a>
-        <a href="https://render.com/"><img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&amp;logo=render&amp;logoColor=black" alt="Render" height="28" /></a>
+        <a href="https://developer.nvidia.com/cuda-toolkit"><img src="https://img.shields.io/badge/CUDA-475569?style=for-the-badge&amp;logo=nvidia&amp;logoColor=white" alt="CUDA" height="28" /></a>
+        <a href="https://developer.nvidia.com/tensorrt"><img src="https://img.shields.io/badge/TensorRT_FP16-475569?style=for-the-badge&amp;logo=nvidia&amp;logoColor=white" alt="TensorRT FP16" height="28" /></a>
+        <a href="https://docs.vllm.ai/"><img src="https://img.shields.io/badge/vLLM-475569?style=for-the-badge" alt="vLLM" height="28" /></a>
+        <a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C%2B%2B_SDK-475569?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" alt="C++ SDK" height="28" /></a>
       </p>
-      <p>Spring Boot · RESTful API · Vite · Astro · Tailwind CSS · JavaScript/HTML/CSS · Prometheus/Grafana</p>
+      <p>
+        <span style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">kernel fusion</span>
+        <span style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">operator fusion</span>
+        <span style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">memory optimization</span>
+        <span style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">async copy</span>
+        <span style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">dynamic library packaging</span>
+        <a href="https://docs.python.org/3/library/concurrency.html" style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">Python multiprocessing / multi-threading</a>
+        <a href="https://docs.python.org/3/reference/introduction.html#alternate-implementations" style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">PyPy / CPython</a>
+      </p>
     </td>
     <td width="50%" valign="top">
-      <h3>Data &amp; Math</h3>
+      <h3>Engineering</h3>
       <p>
-        <a href="https://en.wikipedia.org/wiki/MySQL"><img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL" height="28" /></a>
-        <a href="https://redis.io/"><img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&amp;logo=redis&amp;logoColor=white" alt="Redis" height="28" /></a>
-        <a href="https://milvus.io/"><img src="https://img.shields.io/badge/Milvus-00A1EA?style=for-the-badge" alt="Milvus" height="28" /></a>
-        <a href="https://github.com/facebookresearch/faiss"><img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" alt="FAISS" height="28" /></a>
-        <a href="https://www.elastic.co/elasticsearch"><img src="https://img.shields.io/badge/Elasticsearch-00BFB3?style=for-the-badge&amp;logo=elasticsearch&amp;logoColor=white" alt="Elasticsearch" height="28" /></a>
+        <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-475569?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" height="28" /></a>
+        <a href="https://vuejs.org/"><img src="https://img.shields.io/badge/Vue3-475569?style=for-the-badge&amp;logo=vuedotjs&amp;logoColor=white" alt="Vue3" height="28" /></a>
+        <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-475569?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" height="28" /></a>
+        <a href="https://kubernetes.io/"><img src="https://img.shields.io/badge/Kubernetes-475569?style=for-the-badge&amp;logo=kubernetes&amp;logoColor=white" alt="Kubernetes" height="28" /></a>
       </p>
-      <p>nonlinear/convex optimization · dynamic programming/stochastic optimization · robust estimation · numerical analysis</p>
+      <p>
+        <a href="https://spring.io/projects/spring-boot" style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">Spring Boot</a>
+        <a href="https://developer.mozilla.org/en-US/docs/Glossary/REST" style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">RESTful API</a>
+        <a href="https://vite.dev/" style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">Vite</a>
+        <a href="https://astro.build/" style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">Astro</a>
+        <a href="https://tailwindcss.com/" style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">Tailwind CSS</a>
+        <a href="https://developer.mozilla.org/en-US/docs/Web" style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">JavaScript/HTML/CSS</a>
+        <a href="https://prometheus.io/" style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">Prometheus/Grafana</a>
+        <a href="https://git-scm.com/" style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">Git</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Data &amp; Storage</h3>
+      <p>
+        <a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/MySQL-475569?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL" height="28" /></a>
+        <a href="https://redis.io/"><img src="https://img.shields.io/badge/Redis-475569?style=for-the-badge&amp;logo=redis&amp;logoColor=white" alt="Redis" height="28" /></a>
+        <a href="https://milvus.io/"><img src="https://img.shields.io/badge/Milvus-475569?style=for-the-badge" alt="Milvus" height="28" /></a>
+        <a href="https://github.com/facebookresearch/faiss"><img src="https://img.shields.io/badge/FAISS-475569?style=for-the-badge" alt="FAISS" height="28" /></a>
+        <a href="https://www.elastic.co/elasticsearch"><img src="https://img.shields.io/badge/Elasticsearch-475569?style=for-the-badge&amp;logo=elasticsearch&amp;logoColor=white" alt="Elasticsearch" height="28" /></a>
+      </p>
+      <p>
+        <a href="https://dev.mysql.com/doc/refman/8.4/en/partitioning.html" style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">MySQL partitioning</a>
+        <a href="https://redis.io/solutions/caching/" style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">Redis caching</a>
+        <a href="https://milvus.io/docs/index.md" style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">vector indexing</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Math &amp; Optimization</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Convex_Optimization-475569?style=for-the-badge" alt="Convex Optimization" height="28" />
+        <img src="https://img.shields.io/badge/Nonlinear_Optimization-475569?style=for-the-badge" alt="Nonlinear Optimization" height="28" />
+        <img src="https://img.shields.io/badge/Dynamic_Programming_%2F_Stochastic_Optimization-475569?style=for-the-badge" alt="Dynamic Programming / Stochastic Optimization" height="28" />
+        <img src="https://img.shields.io/badge/Robust_Estimation-475569?style=for-the-badge" alt="Robust Estimation" height="28" />
+        <img src="https://img.shields.io/badge/Numerical_Analysis-475569?style=for-the-badge" alt="Numerical Analysis" height="28" />
+      </p>
+      <p>
+        <a href="https://numpy.org/" style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">NumPy</a>
+        <a href="https://www.mathworks.com/products/matlab.html" style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">MATLAB</a>
+        <a href="https://www.r-project.org/" style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">R</a>
+        <span style="display:inline-block;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px;line-height:1.4;border-radius:999px;background:#f0f3f6;color:#24292f;text-decoration:none;border:1px solid #d0d7de">model abstraction to objective + constraints</span>
+      </p>
     </td>
   </tr>
 </table>
