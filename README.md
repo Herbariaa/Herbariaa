@@ -147,9 +147,9 @@
 
 ## 📝 Technical Writing
 
-- [CUDA / Inference Acceleration]([[BLOG_CUDA_URL]]) — CUDA and TensorRT work behind the Henan Investment Group project
-- [LLM Applications]([[BLOG_LLM_URL]]) — RAG reranking and QLoRA fine-tuning from the Shangshi Capital project
-- [Engineering Delivery]([[BLOG_ENGINEERING_URL]]) — FastAPI serving, C++ SDK, Docker/K8s deployment
+- [Building an evaluable Chinese RAG from scratch: real gains from chunking, RRF and reranking](https://herbaria.blog/posts/400-docrag-rag-evaluation/) — why a one-hit improvement at Recall@3 is still worth reporting, and what the benchmark does not prove
+- [The same constrained optimization problem, written in Python and C++](https://herbaria.blog/posts/401-invest-opt-engine-python-cpp/) — exact box+simplex projection, FISTA with adaptive restart, cross-language parity checks, and a 6.41× demo speedup with its limits
+- [Five gates before an agent calls a tool](https://herbaria.blog/posts/402-agent-guard-tool-calling/) — policy, fail-closed approval, budgets, transient-only retries and redacted audit traces
 
 ## 🤝 Let's Get Connected
 
