@@ -6,6 +6,8 @@
 
 <h2 align="left">Hi there! 👋 I'm Herbariaa, Full-Stack AI Engineer 💻</h2>
 
+<img src="assets/tech-stack.svg" alt="Tech Stack" width="100%" />
+
 ## 👨🏻‍💻 About Me
 
 - I'm a Full-Stack AI Engineer focused on LLM applications (RAG / Agent / LoRA fine-tuning) and algorithm engineering (CUDA / TensorRT / C++ SDK), with production experience in financial asset management scenarios.
