@@ -1,0 +1,23 @@
+<svg width="470" height="232" viewBox="0 0 470 232" xmlns="http://www.w3.org/2000/svg" role="img">
+<style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;}</style>
+<rect x="0.5" y="0.5" rx="6" width="469" height="231" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="25" y="40" fill="#58a6ff" font-size="18" font-weight="700">Top Languages by Repo</text>
+<text x="25" y="59" fill="#8b949e" font-size="11">primary language per public repository · 9 repos</text>
+<line x1="25" y1="66" x2="445" y2="66" stroke="#30363d" stroke-width="1"/>
+<text x="25" y="107" fill="#c9d1d9" font-size="13">Python</text>
+<rect x="142" y="94" rx="4" width="210" height="17" fill="#21262d"/>
+<rect x="142" y="94" rx="4" width="210" height="17" fill="#3776AB"/>
+<text x="445" y="107" fill="#8b949e" font-size="13" text-anchor="end">5</text>
+<text x="25" y="138" fill="#c9d1d9" font-size="13">Astro</text>
+<rect x="142" y="125" rx="4" width="210" height="17" fill="#21262d"/>
+<rect x="142" y="125" rx="4" width="42" height="17" fill="#FF5D01"/>
+<text x="445" y="138" fill="#8b949e" font-size="13" text-anchor="end">1</text>
+<text x="25" y="169" fill="#c9d1d9" font-size="13">Vue</text>
+<rect x="142" y="156" rx="4" width="210" height="17" fill="#21262d"/>
+<rect x="142" y="156" rx="4" width="42" height="17" fill="#41B883"/>
+<text x="445" y="169" fill="#8b949e" font-size="13" text-anchor="end">1</text>
+<text x="25" y="200" fill="#c9d1d9" font-size="13">Other</text>
+<rect x="142" y="187" rx="4" width="210" height="17" fill="#21262d"/>
+<rect x="142" y="187" rx="4" width="84" height="17" fill="#8b949e"/>
+<text x="445" y="200" fill="#8b949e" font-size="13" text-anchor="end">2</text>
+</svg>

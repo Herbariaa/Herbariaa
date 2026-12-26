@@ -186,15 +186,10 @@
 <table width="100%">
   <tr>
     <td width="53.95%" valign="top">
-      <img src="./unsung.svg" width="100%" style="display:block;height:auto" alt="Unsung open source contributions" />
+      <img src="./assets/contributions-snapshot.svg" width="100%" style="display:block;height:auto" alt="Open-source snapshot: public repositories, contributions and top languages" />
     </td>
     <td width="46.05%" valign="top">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Herbariaa&amp;theme=github_dark" width="100%" style="display:block;height:auto" alt="GitHub repositories per language" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Herbariaa&amp;theme=github_dark" width="100%" style="display:block;height:auto" alt="GitHub profile details summary" />
+      <img src="./assets/top-languages.svg" width="100%" style="display:block;height:auto" alt="Top languages by public repository" />
     </td>
   </tr>
 </table>
