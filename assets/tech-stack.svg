@@ -125,7 +125,7 @@
       <path d="M1190 270v20h-20"/>
     </g>
     <text class="hud" x="34" y="15">SYS: ONLINE</text>
-    <text class="hud" x="1168" y="15" text-anchor="end">GPU: 24GB</text>
+    <text class="hud" x="1168" y="15" text-anchor="end">RTX 4090: 24GB</text>
     <text class="hud" x="1168" y="286" text-anchor="end">STATE: STREAMING</text>
 
     <g aria-hidden="true">
@@ -170,10 +170,10 @@
       <path d="M459 61H573" stroke="#1d3a55" stroke-width=".7"/>
       <text class="code-line code-text" x="465" y="70" fill="#7dd3fc" style="animation-delay:0s">def serve(req):</text>
       <text class="code-line code-text" x="465" y="78" fill="#a7f3d0" style="animation-delay:.96s">  ctx = rag.search(req)</text>
-      <text class="code-line code-text" x="465" y="86" fill="#c4b5fd" style="animation-delay:1.92s">  ans = llm.generate(ctx)</text>
-      <text class="code-line code-text" x="465" y="94" fill="#fde68a" style="animation-delay:2.88s">  return trt.infer(ans)</text>
-      <text class="code-line code-text" x="465" y="102" fill="#93c5fd" style="animation-delay:3.84s"># fp16 ready</text>
-      <rect class="cursor" x="508.5" y="97.5" width="2.2" height="5.5" rx=".8" fill="#e2e8f0"/>
+      <text class="code-line code-text" x="465" y="86" fill="#c4b5fd" style="animation-delay:1.92s">  ans = llm.run(ctx)</text>
+      <text class="code-line code-text" x="465" y="94" fill="#fde68a" style="animation-delay:2.88s">  return trt.run(ans)</text>
+      <text class="code-line code-text" x="465" y="102" fill="#93c5fd" style="animation-delay:3.84s"># fp16 inference</text>
+      <rect class="cursor" x="527.5" y="97.5" width="2.2" height="5.5" rx=".8" fill="#e2e8f0"/>
     </g>
 
     <!-- secondary screen: live metric curve -->
@@ -210,8 +210,8 @@
         <rect x="732" y="172" width="5" height="5" rx="1"/><rect x="740" y="172" width="5" height="5" rx="1"/><rect x="748" y="172" width="5" height="5" rx="1"/><rect x="756" y="172" width="5" height="5" rx="1"/><rect x="764" y="172" width="5" height="5" rx="1"/><rect x="772" y="172" width="5" height="5" rx="1"/><rect x="780" y="172" width="5" height="5" rx="1"/><rect x="788" y="172" width="5" height="5" rx="1"/>
         <rect x="732" y="180" width="5" height="5" rx="1"/><rect x="740" y="180" width="5" height="5" rx="1"/><rect x="748" y="180" width="5" height="5" rx="1"/><rect x="756" y="180" width="5" height="5" rx="1"/><rect x="764" y="180" width="5" height="5" rx="1"/><rect x="772" y="180" width="5" height="5" rx="1"/><rect x="780" y="180" width="5" height="5" rx="1"/><rect x="788" y="180" width="5" height="5" rx="1"/>
       </g>
-      <text class="chip-label" x="765" y="220" text-anchor="middle">NVIDIA</text>
-      <text class="chip-label" x="765" y="232" text-anchor="middle">RTX 4090 24GB</text>
+      <text class="chip-label" x="765" y="220" text-anchor="middle">CUDA DEVICE · 24GB VRAM</text>
+      <text class="chip-label" x="765" y="232" text-anchor="middle">FP16 · TensorRT · SM 8.9</text>
     </g>
 
     <!-- engineer: rear silhouette, headphones, hoodie, hands and arms -->
@@ -275,8 +275,8 @@
       <text class="term-cmd" x="25" y="256">$ python serve.py</text>
       <text class="term" x="32" y="265">:8000 running</text>
       <text class="term-cmd" x="25" y="274">$ docker ps</text>
-      <text class="term" x="32" y="283">api  Up 2m</text>
-      <rect class="cursor" x="71" y="278" width="2" height="5.4" rx=".7" fill="#67e8f9"/>
+      <text class="term" x="32" y="283">api   Up 2 minutes</text>
+      <rect class="cursor" x="101" y="278" width="2" height="5.4" rx=".7" fill="#67e8f9"/>
     </g>
 
     <g aria-hidden="true">
@@ -303,7 +303,7 @@
       <rect class="core-glow" x="202" y="91" width="70" height="40" rx="20.0" fill="#a78bfa" filter="url(#glow-sm)" style="animation-delay:-1.29s"/>
       <rect class="core-ring" x="205" y="94" width="64" height="34" rx="17.0" fill="#0a1425" stroke="#a78bfa" stroke-opacity=".62" stroke-width="1.4"/>
       <text class="core-text" x="237.0" y="116" text-anchor="middle">RAG</text>
-      <text class="metric" x="202" y="145">RAG: Recall@5 0.86</text>
+      <text class="metric" x="202" y="145">RAG: Recall@5 0.86 · P99 180ms</text>
     </g>
 
     <g class="bubble" style="animation-delay:-2.48s">
@@ -331,13 +331,14 @@
       <rect class="core-glow" x="1045" y="17" width="110" height="40" rx="20.0" fill="#fb923c" filter="url(#glow-sm)" style="animation-delay:-3.44s"/>
       <rect class="core-ring" x="1048" y="20" width="104" height="34" rx="17.0" fill="#0a1425" stroke="#fb923c" stroke-opacity=".62" stroke-width="1.4"/>
       <text class="core-text" x="1100.0" y="42" text-anchor="middle">PyTorch</text>
+      <text class="metric" x="1046" y="74">training / inference</text>
     </g>
 
     <g class="bubble" style="animation-delay:-4.33s">
       <rect class="core-glow" x="867" y="21" width="88" height="40" rx="20.0" fill="#f472b6" filter="url(#glow-sm)" style="animation-delay:-3.87s"/>
       <rect class="core-ring" x="870" y="24" width="82" height="34" rx="17.0" fill="#0a1425" stroke="#f472b6" stroke-opacity=".62" stroke-width="1.4"/>
       <text class="core-text" x="911.0" y="46" text-anchor="middle">vLLM</text>
-      <text class="metric" x="868" y="74">vLLM: P99 180ms</text>
+      <text class="metric" x="868" y="74">vLLM: serving / batching</text>
     </g>
 
     <g class="bubble" style="animation-delay:-4.70s">
