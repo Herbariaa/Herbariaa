@@ -153,15 +153,20 @@
 ## 🤝 Let's Get Connected
 
 <p align="left">
-  <a href="https://github.com/Herbariaa"><img src="https://img.shields.io/badge/GitHub-Herbariaa-3a4b5c?style=flat-square&amp;logo=github&amp;logoColor=white&amp;labelColor=24292f" alt="GitHub: Herbariaa" /></a>
-  <a href="https://herbaria.blog"><img src="https://img.shields.io/badge/Blog-herbaria.blog-3a4b5c?style=flat-square&amp;logo=astro&amp;logoColor=white&amp;labelColor=24292f" alt="Blog: herbaria.blog" /></a>
-  <a href="mailto:dclls@foxmail.com"><img src="https://img.shields.io/badge/Email-dclls%40foxmail.com-3a4b5c?style=flat-square&amp;labelColor=24292f" alt="Email: dclls@foxmail.com" /></a>
-  <a href="https://www.youtube.com/@Herbariaa"><img src="https://img.shields.io/badge/YouTube-%40Herbariaa-3a4b5c?style=flat-square&amp;logo=youtube&amp;logoColor=white&amp;labelColor=24292f" alt="YouTube: @Herbariaa" /></a>
-  <a href="https://x.com/Herbaria_"><img src="https://img.shields.io/badge/X-Herbaria__-3a4b5c?style=flat-square&amp;logo=x&amp;logoColor=white&amp;labelColor=24292f" alt="X: Herbaria_" /></a>
-  <a href="https://space.bilibili.com/651073865"><img src="https://img.shields.io/badge/Bilibili-651073865-3a4b5c?style=flat-square&amp;logo=bilibili&amp;logoColor=white&amp;labelColor=24292f" alt="Bilibili: 651073865" /></a>
-  <br />
-  <a href="https://militai.top"><img src="https://img.shields.io/badge/MilitAI-militai.top-3a4b5c?style=flat-square&amp;labelColor=24292f" alt="MilitAI: militai.top" /></a>
+  <a href="https://github.com/Herbariaa"><img src="https://img.shields.io/badge/GitHub-Herbariaa-181717?style=flat-square&amp;logo=github&amp;logoColor=white&amp;labelColor=24292f" alt="GitHub: Herbariaa" /></a>
+  <a href="mailto:dclls@foxmail.com"><img src="https://img.shields.io/badge/Email-dclls%40foxmail.com-D14836?style=flat-square&amp;labelColor=B3261E" alt="Email: dclls@foxmail.com" /></a>
+  <a href="https://www.youtube.com/@Herbariaa"><img src="https://img.shields.io/badge/YouTube-%40Herbariaa-FF0000?style=flat-square&amp;logo=youtube&amp;logoColor=white&amp;labelColor=CC0000" alt="YouTube: @Herbariaa" /></a>
+  <a href="https://x.com/Herbaria_"><img src="https://img.shields.io/badge/X-Herbaria__-000000?style=flat-square&amp;logo=x&amp;logoColor=white&amp;labelColor=000000" alt="X: Herbaria_" /></a>
+  <a href="https://space.bilibili.com/651073865"><img src="https://img.shields.io/badge/Bilibili-651073865-00A1D6?style=flat-square&amp;logo=bilibili&amp;logoColor=white&amp;labelColor=FB7299" alt="Bilibili: 651073865" /></a>
   <span><img src="https://img.shields.io/badge/WeChat%3A%20AiHa1bara-3a4b5c?style=flat-square&amp;logo=wechat&amp;logoColor=white&amp;labelColor=24292f" alt="WeChat: AiHa1bara" /></span>
+</p>
+
+<hr style="border:0;border-top:1px solid #d0d7de;opacity:.35;margin:12px 0;" />
+
+<p align="left">
+  <a href="https://militai.top"><img src="https://img.shields.io/badge/MilitAI-militai.top-3a4b5c?style=flat-square&amp;labelColor=24292f" alt="MilitAI: militai.top" /></a>
+  <a href="https://word2md-online.onrender.com"><img src="https://img.shields.io/badge/Word2MD-Live_Demo-3a4b5c?style=flat-square&amp;logo=render&amp;logoColor=white&amp;labelColor=24292f" alt="Word2MD: Live Demo" /></a>
+  <a href="https://herbaria.blog"><img src="https://img.shields.io/badge/Herbaria%27s_Blog-herbaria.blog-6D28D9?style=flat-square&amp;logo=astro&amp;logoColor=white&amp;labelColor=4C1D95" alt="Herbaria's Blog: herbaria.blog" /></a>
 </p>
 
 ## 📊 Contributions
@@ -169,17 +174,18 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Herbariaa&amp;theme=github_dark" width="100%" style="display:block;height:auto" alt="GitHub profile details summary" />
+      <img src="./unsung.svg" width="100%" style="display:block;height:auto" alt="Unsung open source contributions" />
     </td>
     <td width="50%" valign="top">
       <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Herbariaa&amp;theme=github_dark" width="100%" style="display:block;height:auto" alt="GitHub repositories per language" />
     </td>
   </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Herbariaa&amp;theme=github_dark" width="100%" style="display:block;height:auto" alt="GitHub profile details summary" />
+    </td>
+  </tr>
 </table>
-
-<p align="center">
-  <img src="./unsung.svg" width="600" style="display:block;max-width:100%;height:auto;margin:0 auto;" alt="Unsung open source contributions" />
-</p>
 
 <p align="center">
   <picture>
