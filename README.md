@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;duration=3000&amp;pause=800&amp;color=2F81F7&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Full-Stack+AI+Engineer;LLM+Applications+%C2%B7+CUDA+Acceleration+%C2%B7+Inference+Serving;Math+background%2C+systems+mindset%2C+AI+in+production" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;duration=3000&amp;pause=800&amp;color=2F81F7&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Full-Stack+AI+Engineer;LLM+Apps+%C2%B7+CUDA+Acceleration+%C2%B7+Inference+Serving;Math+background%2C+systems+mindset%2C+AI+in+production" alt="Typing SVG" />
 
 </div>
 
