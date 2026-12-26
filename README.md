@@ -139,9 +139,11 @@
 | **[Word2MD](https://word2md-online.onrender.com)** · [Code](https://github.com/Herbariaa/word2md-online) | A free online tool that converts `.docx` documents to Markdown, uploads embedded images to GitHub, and serves them through jsDelivr. | Python · FastAPI · Docker |
 | **[Herbaria's Blog](https://herbaria.blog)** · [Code](https://github.com/Herbariaa/Herbariaa_blog) | A personal technical blog with deep dives into Python, AI, and backend engineering, built on a customized Astro site. | Astro · TypeScript · Tailwind CSS |
 | **[MilitAI](https://www.militai.top)** · [Code](https://github.com/Herbariaa/MilitAI) | An AI platform template (in progress) — responsive landing page with destination cards and a custom visual layout, as the starting point for an AI platform I plan to build. | HTML · CSS |
-| CUDA / RAG Demo (coming soon) | Minimal reproducible demos for CUDA batch acceleration and RAG reranking | Python · CUDA · FastAPI |
+| **[docrag](https://github.com/Herbariaa/docrag)** | An evaluable, citation-first Chinese RAG toolkit — structure-aware chunking, BM25 + hashed-vector RRF, lexical rerank, cited answers, FastAPI, and a Recall@K / MRR benchmark. | Python · BM25 · RRF · FastAPI |
+| **[invest-opt-engine](https://github.com/Herbariaa/invest-opt-engine)** | Constrained mean-variance portfolio optimizer with exact box+simplex projection and FISTA; Python reference + C++ core via ctypes, served with FastAPI, plus a walk-forward backtest. | Python · C++ · ctypes · FastAPI |
+| **[agent-guard](https://github.com/Herbariaa/agent-guard)** | Runtime guardrails for tool-calling agents: risk-aware policy, fail-closed human approval, budgets, transient-only retries and redacted JSONL audit traces. | Python · Agents · Human-in-the-loop |
 
-> Production-grade work on CUDA acceleration, TensorRT inference, and RAG reranking is covered in my technical blog. Public demos are being prepared and will be added here.
+> The three repositories above are personal open-source projects with synthetic demo data. My production work on CUDA acceleration, TensorRT inference and RAG reranking (company projects) is described in my technical blog and is not open-sourced.
 
 ## 📝 Technical Writing
 
