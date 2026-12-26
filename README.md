@@ -21,6 +21,7 @@
 - CUDA numerical acceleration: GPU parallelization for batch asset valuation/backtesting, 100k-asset batch reduced from 15min to 2min, peak VRAM from 18GB to 9GB.
 - Inference serving: TensorRT FP16 latency 8.5ms → 4.2ms; vLLM + Agent microservice packaging and load testing.
 - Quantitative backtesting & optimization: Python multiprocessing, NumPy, C++ extension, objective/constraint modeling.
+- Public benchmark: [ai-prod-bench](https://github.com/Herbariaa/ai-prod-bench) — reproducible synthetic harnesses and production-vs-synthetic methodology for the CUDA, TensorRT and RAG metrics above.
 
 ## 🛠️ Technologies and Tools I Use
 
@@ -136,17 +137,21 @@
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| **[Word2MD](https://word2md-online.onrender.com)** · [Code](https://github.com/Herbariaa/word2md-online) | A free online tool that converts `.docx` documents to Markdown, uploads embedded images to GitHub, and serves them through jsDelivr. | Python · FastAPI · Docker |
-| **[Herbaria's Blog](https://herbaria.blog)** · [Code](https://github.com/Herbariaa/Herbariaa_blog) | A personal technical blog with deep dives into Python, AI, and backend engineering, built on a customized Astro site. | Astro · TypeScript · Tailwind CSS |
-| **[MilitAI](https://www.militai.top)** · [Code](https://github.com/Herbariaa/MilitAI) | An AI platform template (in progress) — responsive landing page with destination cards and a custom visual layout, as the starting point for an AI platform I plan to build. | HTML · CSS |
+| **[ai-prod-bench](https://github.com/Herbariaa/ai-prod-bench)** | Reproducible synthetic benchmarks for three production metrics: CUDA asset backtest, TensorRT FP16 risk MLP, and Chinese RAG reranking. Production reference numbers and locally measured synthetic results are kept separate. | Python · CUDA · TensorRT · RAG |
 | **[docrag](https://github.com/Herbariaa/docrag)** | An evaluable, citation-first Chinese RAG toolkit — structure-aware chunking, BM25 + hashed-vector RRF, lexical rerank, cited answers, FastAPI, and a Recall@K / MRR benchmark. | Python · BM25 · RRF · FastAPI |
 | **[invest-opt-engine](https://github.com/Herbariaa/invest-opt-engine)** | Constrained mean-variance portfolio optimizer with exact box+simplex projection and FISTA; Python reference + C++ core via ctypes, served with FastAPI, plus a walk-forward backtest. | Python · C++ · ctypes · FastAPI |
 | **[agent-guard](https://github.com/Herbariaa/agent-guard)** | Runtime guardrails for tool-calling agents: risk-aware policy, fail-closed human approval, budgets, transient-only retries and redacted JSONL audit traces. | Python · Agents · Human-in-the-loop |
+| **[Word2MD](https://word2md-online.onrender.com)** · [Code](https://github.com/Herbariaa/word2md-online) | A free online tool that converts `.docx` documents to Markdown, uploads embedded images to GitHub, and serves them through jsDelivr. | Python · FastAPI · Docker |
+| **[Herbaria's Blog](https://herbaria.blog)** · [Code](https://github.com/Herbariaa/Herbariaa_blog) | A personal technical blog with deep dives into Python, AI, and backend engineering, built on a customized Astro site. | Astro · TypeScript · Tailwind CSS |
+| **[MilitAI](https://www.militai.top)** · [Code](https://github.com/Herbariaa/MilitAI) | An AI platform template (in progress) — responsive landing page with destination cards and a custom visual layout, as the starting point for an AI platform I plan to build. | HTML · CSS |
 
-> The three repositories above are personal open-source projects with synthetic demo data. My production work on CUDA acceleration, TensorRT inference and RAG reranking (company projects) is described in my technical blog and is not open-sourced.
+> The personal open-source projects above use synthetic demo data. My company work is not open-sourced; the three production metrics are documented as public case studies with a clear production-vs-synthetic boundary: [CUDA backtest](https://herbaria.blog/posts/403-cuda-backtest-benchmark/), [TensorRT FP16](https://herbaria.blog/posts/404-tensorrt-fp16-accuracy-regression/) and [RAG reranking](https://herbaria.blog/posts/405-rag-recall-evaluation/).
 
 ## 📝 Technical Writing
 
+- [CUDA backtest 15min→2min: making a production metric reproducible](https://herbaria.blog/posts/403-cuda-backtest-benchmark/) — fused kernel, coalesced access, CPU/CUDA parity, and why the public repo does not invent GPU numbers
+- [TensorRT FP16 halves latency while AUC moves by 0.001](https://herbaria.blog/posts/404-tensorrt-fp16-accuracy-regression/) — ONNX export, FP16 engine, latency distribution and AUC regression on one fixed test set
+- [RAG Recall@5 0.72→0.86: 200 queries, rerank gains and failure analysis](https://herbaria.blog/posts/405-rag-recall-evaluation/) — paired bootstrap CI, exact McNemar test, candidate-pool misses and the latency cost of reranking
 - [Building an evaluable Chinese RAG from scratch: real gains from chunking, RRF and reranking](https://herbaria.blog/posts/400-docrag-rag-evaluation/) — why a one-hit improvement at Recall@3 is still worth reporting, and what the benchmark does not prove
 - [The same constrained optimization problem, written in Python and C++](https://herbaria.blog/posts/401-invest-opt-engine-python-cpp/) — exact box+simplex projection, FISTA with adaptive restart, cross-language parity checks, and a 6.41× demo speedup with its limits
 - [Five gates before an agent calls a tool](https://herbaria.blog/posts/402-agent-guard-tool-calling/) — policy, fail-closed approval, budgets, transient-only retries and redacted audit traces
