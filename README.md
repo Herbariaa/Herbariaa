@@ -143,9 +143,9 @@
 | **[agent-guard](https://github.com/Herbariaa/agent-guard)** | Runtime guardrails for tool-calling agents: risk-aware policy, fail-closed human approval, budgets, transient-only retries and redacted JSONL audit traces. | Python · Agents · Human-in-the-loop |
 | **[finetune-lab](https://github.com/Herbariaa/finetune-lab)** | QLoRA training and evaluation lab for Qwen2.5-0.5B-Instruct: configs, synthetic instruction data, answer-only loss, EM / Token F1 scoring and a RTX 3070 runbook. Training/eval scripts and tests are in place; GPU results are pending the RTX 3070 run. | Python · PyTorch · PEFT · QLoRA |
 | **[militai-gateway](https://github.com/Herbariaa/militai-gateway)** | Spring Boot gateway for MilitAI: tool registry, MySQL call records and Redis / in-memory rate limiting. Tool proxying and authentication are the next issues. | Java 17 · Spring Boot · MySQL · Redis |
-| **[Any2MD](https://word2md-online.onrender.com)** · [Code](https://github.com/Herbariaa/any2md) | Converts DOCX, PDF, images, audio and video to structured Markdown. Online version plus a downloadable local installer so OCR and speech transcription run on the user's own machine. | Python · FastAPI · RapidOCR · faster-whisper · Docker |
+| **[Any2MD](https://www.militai.top/projects/any2md)** · [Code](https://github.com/Herbariaa/any2md) | Converts DOCX, PDF and images to Markdown right in the browser (files never leave the device); the local installer adds OCR, speech transcription and video support. | Python · FastAPI · RapidOCR · faster-whisper · browser-native |
 | **[Herbaria's Blog](https://herbaria.blog)** · [Code](https://github.com/Herbariaa/Herbariaa_blog) | A personal technical blog with deep dives into Python, AI, and backend engineering, built on a customized Astro site. | Astro · TypeScript · Tailwind CSS |
-| **[MilitAI](https://www.militai.top)** · [Code](https://github.com/Herbariaa/MilitAI) | Open-source AI tools platform: Any2MD, docrag retrieval QA, portfolio optimization and agent-guard — four live browser-based tools with source, benchmarks and implementation notes. | Vue 3 · Vite · TypeScript · Tailwind CSS |
+| **[MilitAI](https://www.militai.top)** · [Code](https://github.com/Herbariaa/MilitAI) | **Militate against the odds** — a long-term open-source AI lab: an eight-project matrix, four browser-native demos, reproducible benchmarks and a public build-in-the-open process. | Vue 3 · Vite · TypeScript · Tailwind CSS |
 
 > The personal open-source projects above use synthetic demo data. My company work is not open-sourced; the three production metrics are documented as public case studies with a clear production-vs-synthetic boundary: [CUDA backtest](https://herbaria.blog/posts/403-cuda-backtest-benchmark/), [TensorRT FP16](https://herbaria.blog/posts/404-tensorrt-fp16-accuracy-regression/) and [RAG reranking](https://herbaria.blog/posts/405-rag-recall-evaluation/).
 
@@ -179,8 +179,8 @@
 
 <p align="left">
   <a href="https://herbaria.blog"><img src="https://img.shields.io/badge/Herbaria%27s_Blog-herbaria.blog-6D28D9?style=flat-square&amp;logo=astro&amp;logoColor=white&amp;labelColor=4C1D95" alt="Herbaria's Blog: herbaria.blog" /></a>
-  <a href="https://militai.top"><img src="./assets/militai-badge.svg" width="110" height="20" alt="MilitAI: militai.top" /></a>
-  <a href="https://word2md-online.onrender.com"><img src="https://img.shields.io/badge/Word2MD-Live_Demo-3a4b5c?style=flat-square&amp;logo=render&amp;logoColor=white&amp;labelColor=24292f" alt="Any2MD: Live Demo" /></a>
+  <a href="https://www.militai.top"><img src="./assets/militai-badge.svg" width="110" height="20" alt="MilitAI: militai.top" /></a>
+  <a href="https://www.militai.top/projects/any2md"><img src="https://img.shields.io/badge/Any2MD-Live_Demo-3a4b5c?style=flat-square&amp;logoColor=white&amp;labelColor=24292f" alt="Any2MD: Live Demo" /></a>
 </p>
 
 ## 📊 Contributions
