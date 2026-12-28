@@ -137,10 +137,10 @@
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| **[ai-prod-bench](https://github.com/Herbariaa/ai-prod-bench)** | Reproducible synthetic benchmarks for CUDA asset backtest, TensorRT FP16 risk MLP, Chinese RAG reranking and a vLLM serving harness (TTFT / TPOT / throughput). RTX 3070 GPU results are checked in; production references and synthetic results are kept separate. | Python · CUDA · TensorRT · RAG · vLLM |
+| **[ai-prod-bench](https://github.com/Herbariaa/ai-prod-bench)** | Reproducible synthetic benchmarks for CUDA asset backtest, TensorRT FP16 risk MLP, Chinese RAG reranking and a vLLM serving harness (TTFT / TPOT / throughput). RTX 3070 GPU results are checked in; `prodbench-rag-report` (v0.3.0) recomputes paired bootstrap CI and exact McNemar tests from committed per-query results; production references and synthetic results are kept separate. | Python · CUDA · TensorRT · RAG · vLLM |
 | **[docrag](https://github.com/Herbariaa/docrag)** | An evaluable, citation-first Chinese RAG toolkit — structure-aware chunking, BM25 + hashed-vector RRF, optional BGE embedding and cross-encoder A/B, FAISS index backend, cited answers, FastAPI, and a Recall@K / MRR benchmark. | Python · BM25 · RRF · BGE · FAISS · FastAPI |
 | **[invest-opt-engine](https://github.com/Herbariaa/invest-opt-engine)** | Constrained mean-variance portfolio optimizer with exact box+simplex projection and FISTA; Python reference + C++ core via ctypes, served with FastAPI, plus a walk-forward backtest. | Python · C++ · ctypes · FastAPI |
-| **[agent-guard](https://github.com/Herbariaa/agent-guard)** | Runtime guardrails for tool-calling agents: risk-aware policy, fail-closed human approval, budgets, transient-only retries and redacted JSONL audit traces. | Python · Agents · Human-in-the-loop |
+| **[agent-guard](https://github.com/Herbariaa/agent-guard)** | Runtime guardrails for tool-calling agents: risk-aware policy, fail-closed human approval, budgets, transient-only retries, redacted JSONL audit traces, and sync/async runtimes with hard per-tool timeouts (v0.2.0). | Python · Agents · Human-in-the-loop |
 | **[finetune-lab](https://github.com/Herbariaa/finetune-lab)** | QLoRA training and evaluation lab for Qwen2.5-0.5B-Instruct: configs, synthetic instruction data, answer-only loss, EM / Token F1 scoring and a RTX 3070 runbook. Training/eval scripts and tests are in place; GPU results are pending the RTX 3070 run. | Python · PyTorch · PEFT · QLoRA |
 | **[militai-gateway](https://github.com/Herbariaa/militai-gateway)** | Spring Boot gateway for MilitAI: tool registry, MySQL call records and Redis / in-memory rate limiting. Tool proxying and authentication are the next issues. | Java 17 · Spring Boot · MySQL · Redis |
 | **[Any2MD](https://www.militai.top/projects/any2md)** · [Code](https://github.com/Herbariaa/any2md) | Converts DOCX, PDF and images to Markdown right in the browser (files never leave the device); the local installer adds OCR, speech transcription and video support. | Python · FastAPI · RapidOCR · faster-whisper · browser-native |
@@ -153,10 +153,10 @@
 
 - [CUDA backtest 15min→2min: making a production metric reproducible](https://herbaria.blog/posts/403-cuda-backtest-benchmark/) — fused kernel, coalesced access, CPU/CUDA parity, and why the public repo does not invent GPU numbers
 - [TensorRT FP16 halves latency while AUC moves by 0.001](https://herbaria.blog/posts/404-tensorrt-fp16-accuracy-regression/) — ONNX export, FP16 engine, latency distribution and AUC regression on one fixed test set
-- [RAG Recall@5 0.72→0.86: 200 queries, rerank gains and failure analysis](https://herbaria.blog/posts/405-rag-recall-evaluation/) — paired bootstrap CI, exact McNemar test, candidate-pool misses and the latency cost of reranking
+- [RAG Recall@5 0.72→0.86: 200 queries, rerank gains and failure analysis](https://herbaria.blog/posts/405-rag-recall-evaluation/) — paired bootstrap CI, exact McNemar test, candidate-pool misses, the latency cost of reranking, and an offline `prodbench-rag-report` CLI that recomputes the statistics from committed per-query JSON
 - [Building an evaluable Chinese RAG from scratch: real gains from chunking, RRF and reranking](https://herbaria.blog/posts/400-docrag-rag-evaluation/) — why a one-hit improvement at Recall@3 is still worth reporting, and what the benchmark does not prove
 - [The same constrained optimization problem, written in Python and C++](https://herbaria.blog/posts/401-invest-opt-engine-python-cpp/) — exact box+simplex projection, FISTA with adaptive restart, cross-language parity checks, and a 6.41× demo speedup with its limits
-- [Five gates before an agent calls a tool](https://herbaria.blog/posts/402-agent-guard-tool-calling/) — policy, fail-closed approval, budgets, transient-only retries and redacted audit traces
+- [Five gates before an agent calls a tool](https://herbaria.blog/posts/402-agent-guard-tool-calling/) — policy, fail-closed approval, budgets, transient-only retries, redacted audit traces, and hard per-tool timeouts in the async runtime (v0.2.0)
 
 ## 🤝 Let's Get Connected
 
