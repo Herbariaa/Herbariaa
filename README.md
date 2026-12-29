@@ -19,9 +19,9 @@
 
 - RAG retrieval & reranking: semantic chunking + vector retrieval + reranking, Recall@5 improved from 0.72 to 0.86 on a 200-item human-annotated eval set.
 - CUDA numerical acceleration: GPU parallelization for batch asset valuation/backtesting, 100k-asset batch reduced from 15min to 2min, peak VRAM from 18GB to 9GB.
-- Inference serving: TensorRT FP16 latency 8.5ms → 4.2ms; vLLM + Agent microservice packaging and load testing.
+- Inference serving: production TensorRT FP16 latency 8.5ms → 4.2ms; public synthetic vLLM serving on RTX 3070 reaches 1,882.3 tok/s at concurrency 8 with 25.60ms p50 TTFT (not a production SLA).
 - Quantitative backtesting & optimization: Python multiprocessing, NumPy, C++ extension, objective/constraint modeling.
-- Public benchmark: [ai-prod-bench](https://github.com/Herbariaa/ai-prod-bench) — reproducible synthetic harnesses and production-vs-synthetic methodology for the CUDA, TensorRT and RAG metrics above.
+- Public benchmark: [ai-prod-bench](https://github.com/Herbariaa/ai-prod-bench) — checked-in synthetic results for RTX 3070 / 4090 CUDA, TensorRT, RAG and RTX 3070 vLLM serving, with production references and synthetic measurements kept separate.
 
 ## 🛠️ Technologies and Tools I Use
 
@@ -137,12 +137,12 @@
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| **[ai-prod-bench](https://github.com/Herbariaa/ai-prod-bench)** | Reproducible synthetic benchmarks for CUDA asset backtest, TensorRT FP16 risk MLP, Chinese RAG reranking and a vLLM serving harness (TTFT / TPOT / throughput). RTX 3070 GPU results are checked in; `prodbench-rag-report` (v0.3.0) recomputes paired bootstrap CI and exact McNemar tests from committed per-query results; production references and synthetic results are kept separate. | Python · CUDA · TensorRT · RAG · vLLM |
-| **[docrag](https://github.com/Herbariaa/docrag)** | An evaluable, citation-first Chinese RAG toolkit — structure-aware chunking, BM25 + hashed-vector RRF, optional BGE embedding and cross-encoder A/B, FAISS index backend, cited answers, FastAPI, and a Recall@K / MRR benchmark. | Python · BM25 · RRF · BGE · FAISS · FastAPI |
-| **[invest-opt-engine](https://github.com/Herbariaa/invest-opt-engine)** | Constrained mean-variance portfolio optimizer with exact box+simplex projection and FISTA; Python reference + C++ core via ctypes, served with FastAPI, plus a walk-forward backtest. | Python · C++ · ctypes · FastAPI |
-| **[agent-guard](https://github.com/Herbariaa/agent-guard)** | Runtime guardrails for tool-calling agents: risk-aware policy, fail-closed human approval, budgets, transient-only retries, redacted JSONL audit traces, and sync/async runtimes with hard per-tool timeouts (v0.2.0). | Python · Agents · Human-in-the-loop |
-| **[finetune-lab](https://github.com/Herbariaa/finetune-lab)** | QLoRA training and evaluation lab for Qwen2.5-0.5B-Instruct: configs, synthetic instruction data, answer-only loss, EM / Token F1 scoring and a RTX 3070 runbook. Training/eval scripts and tests are in place; GPU results are pending the RTX 3070 run. | Python · PyTorch · PEFT · QLoRA |
-| **[militai-gateway](https://github.com/Herbariaa/militai-gateway)** | Spring Boot gateway for MilitAI: tool registry, MySQL call records and Redis / in-memory rate limiting. Tool proxying and authentication are the next issues. | Java 17 · Spring Boot · MySQL · Redis |
+| **[ai-prod-bench](https://github.com/Herbariaa/ai-prod-bench)** | Reproducible synthetic benchmarks for CUDA asset backtest, TensorRT FP16 risk MLP, Chinese RAG reranking and OpenAI-compatible vLLM serving. RTX 3070 vLLM serving (1,882.3 tok/s at concurrency 8) and RTX 4090 CUDA / TensorRT reruns are checked in; `prodbench-rag-report` (v0.3.0) recomputes paired bootstrap CI and exact McNemar tests from committed per-query results. Production references and synthetic results stay separate. | Python · CUDA · TensorRT · RAG · vLLM |
+| **[docrag](https://github.com/Herbariaa/docrag)** | Evaluable, citation-first Chinese RAG toolkit v0.6.0 — structure-aware chunking, BM25 + hashed-vector RRF, optional BGE embedding and cross-encoder A/B, FAISS and Milvus index backends, JSON index persistence, PDF layout parsing with page + bbox citations, cited answers, FastAPI and a Recall@K / MRR benchmark (54 tests). | Python · BM25 · RRF · BGE · FAISS · Milvus · PyMuPDF · FastAPI |
+| **[invest-opt-engine](https://github.com/Herbariaa/invest-opt-engine)** | Constrained mean-variance optimizer v0.3.0: FISTA plus Python / C++17 parity for budget and box constraints, OSQP for sector exposure ceilings and a total L1 turnover cap, covariance shrinkage, risk-aversion frontier scan, FastAPI and vectorized walk-forward backtest. | Python · C++17 · OSQP · FISTA · FastAPI |
+| **[agent-guard](https://github.com/Herbariaa/agent-guard)** | Runtime guardrails for tool-calling agents v0.3.0: risk-aware policy, fail-closed approval, budgets, sync / async runtimes with hard per-tool timeouts, explicit idempotent retries, redacted JSONL audit traces and a LangGraph interrupt approval example (74 tests). | Python · asyncio · LangGraph · JSONL |
+| **[finetune-lab](https://github.com/Herbariaa/finetune-lab)** | QLoRA lab for Qwen2.5-0.5B-Instruct v0.2.0: local Alpaca / Dolly adapters, contamination checks, answer-only loss, EM / Token F1, optional BERTScore / LLM-judge interfaces, and a real AutoDL RTX 4090 training + generation-eval smoke on synthetic examples. RTX 3070 reproduction is still pending in Issue #1. | Python · PyTorch · PEFT · QLoRA · BERTScore |
+| **[militai-gateway](https://github.com/Herbariaa/militai-gateway)** | Spring Boot gateway v0.4.0: tool registry, MySQL call records, Redis / in-memory rate limiting, tool proxying with timeout / retry / error mapping, API key / HS256 JWT whitelist auth, Prometheus metrics and a Grafana dashboard (20 tests). Kubernetes manifests and alerting rules remain open. | Java 17 · Spring Boot · MySQL · Redis · Prometheus · Grafana |
 | **[Any2MD](https://www.militai.top/projects/any2md)** · [Code](https://github.com/Herbariaa/any2md) | Converts DOCX, PDF and images to Markdown right in the browser (files never leave the device); the local installer adds OCR, speech transcription and video support. | Python · FastAPI · RapidOCR · faster-whisper · browser-native |
 | **[Herbaria's Blog](https://herbaria.blog)** · [Code](https://github.com/Herbariaa/Herbariaa_blog) | A personal technical blog with deep dives into Python, AI, and backend engineering, built on a customized Astro site. | Astro · TypeScript · Tailwind CSS |
 | **[MilitAI](https://www.militai.top)** · [Code](https://github.com/Herbariaa/MilitAI) | **Militate against the odds** — a long-term open-source AI lab: an eight-project matrix, four browser-native demos, reproducible benchmarks and a public build-in-the-open process. | Vue 3 · Vite · TypeScript · Tailwind CSS |
@@ -155,8 +155,8 @@
 - [TensorRT FP16 halves latency while AUC moves by 0.001](https://herbaria.blog/posts/404-tensorrt-fp16-accuracy-regression/) — ONNX export, FP16 engine, latency distribution and AUC regression on one fixed test set
 - [RAG Recall@5 0.72→0.86: 200 queries, rerank gains and failure analysis](https://herbaria.blog/posts/405-rag-recall-evaluation/) — paired bootstrap CI, exact McNemar test, candidate-pool misses, the latency cost of reranking, and an offline `prodbench-rag-report` CLI that recomputes the statistics from committed per-query JSON
 - [Building an evaluable Chinese RAG from scratch: real gains from chunking, RRF and reranking](https://herbaria.blog/posts/400-docrag-rag-evaluation/) — why a one-hit improvement at Recall@3 is still worth reporting, and what the benchmark does not prove
-- [The same constrained optimization problem, written in Python and C++](https://herbaria.blog/posts/401-invest-opt-engine-python-cpp/) — exact box+simplex projection, FISTA with adaptive restart, cross-language parity checks, and a 6.41× demo speedup with its limits
-- [Five gates before an agent calls a tool](https://herbaria.blog/posts/402-agent-guard-tool-calling/) — policy, fail-closed approval, budgets, transient-only retries, redacted audit traces, and hard per-tool timeouts in the async runtime (v0.2.0)
+- [The same constrained optimization problem, written in Python and C++](https://herbaria.blog/posts/401-invest-opt-engine-python-cpp/) — exact box+simplex projection, FISTA with adaptive restart, cross-language parity checks, and the conditions behind the example speedup (the current repo reports 6.31× median on M4 Pro; general constraints route through OSQP)
+- [Five gates before an agent calls a tool](https://herbaria.blog/posts/402-agent-guard-tool-calling/) — policy, fail-closed approval, budgets, idempotent retries, redacted audit traces, hard per-tool timeouts in the async runtime and a LangGraph approval example (v0.3.0)
 
 ## 🤝 Let's Get Connected
 
@@ -187,15 +187,12 @@
 
 <table width="100%">
   <tr>
-    <td width="53.95%" valign="top">
-      <img src="./unsung.svg" width="100%" style="display:block;height:auto" alt="Unsung open source contributions" />
-    </td>
-    <td width="46.05%" valign="top">
+    <td width="100%" valign="top">
       <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Herbariaa&amp;theme=github_dark" width="100%" style="display:block;height:auto" alt="GitHub repositories per language" />
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center">
+    <td colspan="1" align="center">
       <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Herbariaa&amp;theme=github_dark" width="100%" style="display:block;height:auto" alt="GitHub profile details summary" />
     </td>
   </tr>
